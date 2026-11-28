@@ -22,12 +22,24 @@
     "storage": "committed-json"
   },
   "deploy": {
-    "portal_url": null,
-    "api_base_url": null,
+    "portal_url": "https://india-gi-tags-api.vercel.app",
+    "api_base_url": "https://india-gi-tags-api.vercel.app",
     "health_path": "/health",
     "warmup_path": "/v1/meta"
   },
-  "routes": [],
+  "routes": [
+    { "path": "/", "base": "portal", "kind": "page" },
+    { "path": "/docs", "base": "portal", "kind": "page" },
+    { "path": "/playground", "base": "portal", "kind": "page" },
+    { "path": "/guides", "base": "portal", "kind": "page" },
+    { "path": "/status", "base": "portal", "kind": "page" },
+    { "path": "/v1/gi?state=Maharashtra&goods=Handicraft", "base": "api", "kind": "api" },
+    { "path": "/v1/gi/115", "base": "api", "kind": "api" },
+    { "path": "/v1/states", "base": "api", "kind": "api" },
+    { "path": "/v1/categories", "base": "api", "kind": "api" },
+    { "path": "/v1/meta", "base": "api", "kind": "api" },
+    { "path": "/health", "base": "api", "kind": "api" }
+  ],
   "submission": {
     "terms": ["geographical indications", "india gi", "ipindia", "gi tags india"],
     "targets": [
