@@ -1,0 +1,35 @@
+{
+  "manifest_version": 1,
+  "slug": "india-gi-tags",
+  "name": "India GI Tags API",
+  "one_liner": "Free, keyless REST API for India's officially registered Geographical Indications (GIs) from IP India",
+  "category": "Open Data",
+  "repo": null,
+  "source": {
+    "name": "Office of the Controller General of Patents, Designs and Trade Marks (IP India)",
+    "url": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf",
+    "license": "Government of India public information reuse policy (ipindia.gov.in/copyright-policy): free reproduction in any format with attribution"
+  },
+  "not_provided": [
+    "Unregistered, pending, or refused GI applications",
+    "Authorised user directories (Part B register)",
+    "Product-level polygon boundaries or GPS coordinates"
+  ],
+  "stack": {
+    "runtime": "node22",
+    "backend": "express5",
+    "frontend": "react18-vite5",
+    "storage": "committed-json"
+  },
+  "deploy": {
+    "portal_url": null,
+    "api_base_url": null,
+    "health_path": "/health",
+    "warmup_path": "/v1/meta"
+  },
+  "routes": [],
+  "submission": {
+    "terms": ["geographical indications", "india gi", "ipindia"],
+    "targets": []
+  }
+}
