@@ -1,0 +1,16 @@
+.env
+.env.local
+.env.*.local
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+coverage/
+.superpowers/
+.vercel/
+seo/
+.mobile-check/
+*.log
+.DS_Store
+Thumbs.db
