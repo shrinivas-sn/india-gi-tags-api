@@ -3,8 +3,8 @@
   "slug": "india-gi-tags",
   "name": "India GI Tags API",
   "one_liner": "Free, keyless REST API for India's officially registered Geographical Indications (GIs) from IP India",
-  "category": "Open Data",
-  "repo": null,
+  "category": "Government",
+  "repo": "https://github.com/shrinivas-sn/india-gi-tags-api",
   "source": {
     "name": "Office of the Controller General of Patents, Designs and Trade Marks (IP India)",
     "url": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf",
@@ -29,7 +29,21 @@
   },
   "routes": [],
   "submission": {
-    "terms": ["geographical indications", "india gi", "ipindia"],
-    "targets": []
+    "terms": ["geographical indications", "india gi", "ipindia", "gi tags india"],
+    "targets": [
+      {
+        "repo": "public-apis/public-apis",
+        "pr": null,
+        "row": {
+          "title": "India GI Tags",
+          "url": "https://india-gi-tags-api.vercel.app/docs",
+          "description": "Official IP India Geographical Indications registry covering 684 GI products across 34 states/UTs",
+          "category": "Government",
+          "auth": "No",
+          "https": "Yes",
+          "cors": "Yes"
+        }
+      }
+    ]
   }
 }
