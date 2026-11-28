@@ -26,9 +26,14 @@ export function AppContent() {
   const [healthStatus, setHealthStatus] = useState('operational');
 
   useEffect(() => {
-    apiGet('/health')
+    const controller = new AbortController();
+    apiGet('/health', { signal: controller.signal })
       .then(() => setHealthStatus('operational'))
-      .catch(() => setHealthStatus('offline'));
+      .catch((err) => {
+        if (err.name === 'AbortError') return;
+        setHealthStatus('offline');
+      });
+    return () => controller.abort();
   }, []);
 
   return (

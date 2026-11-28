@@ -31,7 +31,7 @@ Free, keyless REST API serving India's official Geographical Indications (GI) Re
 | `status` | string | Registration status (`Registered`) |
 | `filed_after` | `YYYY-MM-DD` | Filter records whose primary ISO filing date is on or after this date |
 | `filed_before` | `YYYY-MM-DD` | Filter records whose primary ISO filing date is on or before this date |
-| `limit` | integer | Page size (`1`–`200`, default `50`) |
+| `limit` | integer | Page size (`1`–`100`, default `50`) |
 | `offset` | integer | Pagination offset (`>= 0`, default `0`) |
 
 ## Quick Examples

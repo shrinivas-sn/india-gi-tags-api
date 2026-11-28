@@ -68,6 +68,10 @@ test('GET /v1/gi validates bad params (400) and unknown enum values (404 with va
     assert.equal(badArray.status, 400);
     assert.equal((await badArray.json()).error.code, 'INVALID_PARAM');
 
+    const badCalendarDate = await fetch(`${baseUrl}/v1/gi?filed_after=2024-02-30`);
+    assert.equal(badCalendarDate.status, 400);
+    assert.equal((await badCalendarDate.json()).error.code, 'INVALID_PARAM');
+
     const badState = await fetch(`${baseUrl}/v1/gi?state=Atlantis`);
     assert.equal(badState.status, 404);
     const badStateBody = await badState.json();

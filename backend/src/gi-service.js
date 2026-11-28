@@ -42,6 +42,15 @@ function parseDateParam(value, name) {
   if (!ISO_DATE_RE.test(raw)) {
     throw new ApiError(400, 'INVALID_PARAM', `Query parameter '${name}' must use YYYY-MM-DD format.`);
   }
+  const [year, month, day] = raw.split('-').map((n) => Number.parseInt(n, 10));
+  const check = new Date(Date.UTC(year, month - 1, day));
+  if (
+    check.getUTCFullYear() !== year ||
+    check.getUTCMonth() + 1 !== month ||
+    check.getUTCDate() !== day
+  ) {
+    throw new ApiError(400, 'INVALID_PARAM', `Query parameter '${name}' (${raw}) is not a valid calendar date.`);
+  }
   return raw;
 }
 

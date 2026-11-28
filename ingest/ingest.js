@@ -38,6 +38,7 @@ export async function runIngest({
   force = false,
   allowSmall = false,
   fetchImpl = fetch,
+  timeoutMs = 30_000,
 } = {}) {
   await fs.mkdir(dataDir, { recursive: true });
   const tagsPath = path.join(dataDir, 'tags.json');
@@ -57,7 +58,10 @@ export async function runIngest({
     if (!force && existingMeta?.source_etag) headers['If-None-Match'] = existingMeta.source_etag;
     if (!force && existingMeta?.source_last_modified) headers['If-Modified-Since'] = existingMeta.source_last_modified;
 
-    const response = await fetchImpl(SOURCE_PDF_URL, { headers });
+    const response = await fetchImpl(SOURCE_PDF_URL, {
+      headers,
+      signal: AbortSignal.timeout(timeoutMs),
+    });
     if (response.status === 304) {
       return { unchanged: true, reason: 'HTTP 304 Not Modified', meta: existingMeta };
     }

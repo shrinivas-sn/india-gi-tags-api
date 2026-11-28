@@ -26,3 +26,14 @@ Decisions for `india-gi-tags-api`. Written before the code that follows them.
   - Typography: `Fraunces` (editorial serif for headings), `Plus Jakarta Sans` (body UI), `JetBrains Mono` (application numbers, filing dates, JSON payloads).
   - Layout: Left-aligned editorial header, zero eyebrow labels, zero centered hero stack, zero emoji icons; leads immediately with a live searchable GI Registry Ledger + state/goods distribution bar + quick filter pills. Subtle 120ms CSS transitions only, disabled under `prefers-reduced-motion`.
 - **Implementation Workflow Choice (Stage 4b/4c):** Executing the bite-sized TDD plan directly in-session (`executing-plans` + `test-driven-development`), committing each verified unit cleanly on `main`.
+
+## 2026-11-28 — Quality Gates & Verification Audit (Stage 4d)
+
+- **Quality Gates (no-ai-slop, no-ai-slop-writing, code-reviewer, prod-bug-auditor) — attempt 1: STARTED -> PASSED**
+  - Pre-fix findings logged before changes: (1) `ingest/ingest.js` lacked HTTP `AbortSignal.timeout(30_000)` on `fetch`; (2) `backend/src/gi-service.js` `parseDateParam` accepted impossible calendar dates like `2024-02-30`; (3) `frontend/src/pages/HomePage.jsx` lacked an empty-state explanation and reset action on zero matches; (4) `frontend/src/pages/PlaygroundPage.jsx` & `frontend/src/App.jsx` rendered raw backticks in JSX and lacked `AbortController` cleanup for overlapping/unmounted requests; (5) `README.md` listed `limit` max `200` vs backend `100`.
+  - Applied all 5 fixes, added a `backend/test/api.test.js` calendar-date test (`2024-02-30`), and re-ran `npm run verify` (`12/12` backend/ingest tests, `4/4` frontend unit/SSR tests, `1/1` build test, `verify-seo` `0 errors, 0 warnings`), `manifest.js validate` (`valid`), and `real-data-gate` (`PASS`).
+
+- **Live Browser Mobile Verification (§4e) — attempt 1: STARTED -> PASSED**
+  - Headless Chrome mobile check (`390x844`) caught CSS grid track expansion (`772px` wide instead of `390px`) on `/guides` caused by `1fr` (`minmax(auto, 1fr)`) expanding around `<pre>` inside `.guide-article`.
+  - Fixed grid tracks (`minmax(0, 1fr)` and `minmax(min(300px, 100%), 1fr)`) plus `min-width: 0` on `.panel`, `.guide-article`, `.guides-nav`, `.code-block`, `.json-viewer` in `frontend/src/index.css`.
+  - Re-ran full `npm run verify` (`12/12`, `4/4`, `1/1`, `verify-seo` `0 errors, 0 warnings`), `verify-live.mjs` (all 10 HTTP protocol probes + desktop `1280x800` and mobile `390x844` across all 6 routes at exact `390/390px`, zero console/page/network errors, empty-state interaction OK), `manifest validate` (`valid`), and `real-data-gate` (`PASS`).

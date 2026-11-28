@@ -148,19 +148,39 @@ export default function HomePage() {
               </tr>
             </thead>
             <tbody>
-              {rows.map((tag) => (
-                <tr key={tag.sl_no}>
-                  <td className="mono">{tag.app_no}</td>
-                  <td>
-                    <strong>{tag.name}</strong>
+              {rows.length === 0 && !loading ? (
+                <tr>
+                  <td colSpan={5} style={{ textAlign: 'center', padding: '1.75rem 1rem', color: 'var(--text-muted)' }}>
+                    No registered GI tags matched your active filters.{' '}
+                    <button
+                      type="button"
+                      className="btn btn-secondary"
+                      style={{ marginLeft: '0.5rem', padding: '0.3rem 0.7rem', fontSize: '0.85rem' }}
+                      onClick={() => {
+                        setQuery('');
+                        setStateFilter('');
+                        setGoodsFilter('');
+                      }}
+                    >
+                      Reset all filters
+                    </button>
                   </td>
-                  <td>
-                    <span className={goodsPillClass(tag.goods)}>{tag.goods}</span>
-                  </td>
-                  <td className="mono">{tag.filing_date}</td>
-                  <td>{tag.states.join(', ')}</td>
                 </tr>
-              ))}
+              ) : (
+                rows.map((tag) => (
+                  <tr key={tag.sl_no}>
+                    <td className="mono">{tag.app_no}</td>
+                    <td>
+                      <strong>{tag.name}</strong>
+                    </td>
+                    <td>
+                      <span className={goodsPillClass(tag.goods)}>{tag.goods}</span>
+                    </td>
+                    <td className="mono">{tag.filing_date}</td>
+                    <td>{tag.states.join(', ')}</td>
+                  </tr>
+                ))
+              )}
             </tbody>
           </table>
         </div>

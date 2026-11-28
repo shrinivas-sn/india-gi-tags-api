@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import CodeSnippet from '../components/CodeSnippet';
 import CustomSelect from '../components/CustomSelect';
 import JsonViewer from '../components/JsonViewer';
@@ -17,6 +17,7 @@ export default function PlaygroundPage() {
   const [result, setResult] = useState(null);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
+  const controllerRef = useRef(null);
 
   const requestPath = useMemo(() => {
     if (endpoint === '/v1/gi/:appNo') {
@@ -35,21 +36,28 @@ export default function PlaygroundPage() {
   }, [endpoint, q, stateFilter, goodsFilter, appNo, limit]);
 
   async function runRequest(pathToFetch) {
+    controllerRef.current?.abort();
+    const controller = new AbortController();
+    controllerRef.current = controller;
     setLoading(true);
     setError('');
     try {
-      const payload = await apiGet(pathToFetch);
+      const payload = await apiGet(pathToFetch, { signal: controller.signal });
       setResult(payload);
     } catch (err) {
+      if (err.name === 'AbortError') return;
       setError(`${err.code}: ${err.message}`);
       setResult(err.payload ?? null);
     } finally {
-      setLoading(false);
+      if (controllerRef.current === controller) {
+        setLoading(false);
+      }
     }
   }
 
   useEffect(() => {
     runRequest(requestPath);
+    return () => controllerRef.current?.abort();
   }, []);
 
   const curlCmd = `curl -s "${origin}${requestPath}"`;
@@ -59,7 +67,7 @@ export default function PlaygroundPage() {
     <div className="container">
       <h1>Interactive API Playground</h1>
       <p className="hero-lead">
-        Build and run live GET requests against the local or production `/v1` API with zero authentication.
+        Build and run live GET requests against the local or production <code>/v1</code> API with zero authentication.
       </p>
 
       <section className="panel">
@@ -81,7 +89,7 @@ export default function PlaygroundPage() {
           {endpoint === '/v1/gi' && (
             <>
               <div className="field">
-                <label htmlFor="pg-q">Query (`q`)</label>
+                <label htmlFor="pg-q">Query (q)</label>
                 <input
                   id="pg-q"
                   className="input"
@@ -92,7 +100,7 @@ export default function PlaygroundPage() {
               </div>
               <CustomSelect
                 id="pg-state"
-                label="State (`state`)"
+                label="State (state)"
                 value={stateFilter}
                 onChange={setStateFilter}
                 options={snapshot.states.map((s) => s.state)}
@@ -103,7 +111,7 @@ export default function PlaygroundPage() {
 
           {endpoint === '/v1/gi/:appNo' && (
             <div className="field">
-              <label htmlFor="pg-appno">Application No. (`appNo`)</label>
+              <label htmlFor="pg-appno">Application No. (appNo)</label>
               <input
                 id="pg-appno"
                 className="input"
@@ -123,14 +131,14 @@ export default function PlaygroundPage() {
           <div className="two-col" style={{ marginTop: '0.75rem' }}>
             <CustomSelect
               id="pg-goods"
-              label="Goods Class (`goods`)"
+              label="Goods Class (goods)"
               value={goodsFilter}
               onChange={setGoodsFilter}
               options={snapshot.categories.map((c) => c.goods)}
               allLabel="Any class"
             />
             <div className="field">
-              <label htmlFor="pg-limit">Limit (`limit`, 1–100)</label>
+              <label htmlFor="pg-limit">Limit (1–100)</label>
               <input
                 id="pg-limit"
                 className="input"
