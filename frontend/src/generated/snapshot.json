@@ -1,0 +1,1101 @@
+{
+  "meta": {
+    "source_name": "IP India Geographical Indications Registry",
+    "source_url": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf",
+    "source_page_url": "https://ipindia.gov.in/geographical-indications-track-application-list-of-registered-geographical-indications-and-authorised-users-part-a-register-list-of-registered-gi-of-india",
+    "attribution": "Office of the Controller General of Patents, Designs and Trade Marks, Government of India (ipindia.gov.in)",
+    "source_sha256": "e401f55dc35b29f88f2b984417fdaebd1dcbfe89b93486bd6c6885987d4f50fa",
+    "source_bytes": 193497,
+    "source_last_modified": "Sat, 14 Nov 2026 20:01:30 GMT",
+    "source_etag": "\"6af8be1a-2f3d9\"",
+    "fetched_at": "2026-11-28T12:57:51.049Z",
+    "count": 684,
+    "state_count": 34,
+    "goods_counts": {
+      "Agricultural": 225,
+      "Handicraft": 375,
+      "Manufactured": 27,
+      "Food Stuff": 54,
+      "Natural Goods": 3
+    },
+    "earliest_filing_date": "2003-10-27",
+    "latest_filing_date": "2027-02-27"
+  },
+  "states": [
+    {
+      "state": "Uttar Pradesh",
+      "total_count": 81,
+      "single_state_count": 78,
+      "shared_count": 3,
+      "goods_breakdown": {
+        "Agricultural": 14,
+        "Food Stuff": 6,
+        "Handicraft": 56,
+        "Manufactured": 4,
+        "Natural Goods": 1
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "total_count": 76,
+      "single_state_count": 74,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 25,
+        "Food Stuff": 9,
+        "Handicraft": 40,
+        "Manufactured": 2
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "total_count": 55,
+      "single_state_count": 52,
+      "shared_count": 3,
+      "goods_breakdown": {
+        "Handicraft": 14,
+        "Agricultural": 38,
+        "Food Stuff": 2,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Karnataka",
+      "total_count": 49,
+      "single_state_count": 45,
+      "shared_count": 4,
+      "goods_breakdown": {
+        "Handicraft": 21,
+        "Agricultural": 24,
+        "Food Stuff": 1,
+        "Manufactured": 3
+      }
+    },
+    {
+      "state": "Assam",
+      "total_count": 42,
+      "single_state_count": 40,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 12,
+        "Food Stuff": 3,
+        "Handicraft": 23,
+        "Manufactured": 4
+      }
+    },
+    {
+      "state": "Kerala",
+      "total_count": 41,
+      "single_state_count": 37,
+      "shared_count": 4,
+      "goods_breakdown": {
+        "Agricultural": 23,
+        "Food Stuff": 2,
+        "Handicraft": 16
+      }
+    },
+    {
+      "state": "West Bengal",
+      "total_count": 36,
+      "single_state_count": 35,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 11,
+        "Food Stuff": 9,
+        "Handicraft": 16
+      }
+    },
+    {
+      "state": "Gujarat",
+      "total_count": 30,
+      "single_state_count": 29,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 4,
+        "Handicraft": 24,
+        "Natural Goods": 1,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Madhya Pradesh",
+      "total_count": 30,
+      "single_state_count": 27,
+      "shared_count": 3,
+      "goods_breakdown": {
+        "Agricultural": 7,
+        "Food Stuff": 3,
+        "Handicraft": 19,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Uttarakhand",
+      "total_count": 29,
+      "single_state_count": 28,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 17,
+        "Food Stuff": 2,
+        "Handicraft": 9,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Odisha",
+      "total_count": 27,
+      "single_state_count": 26,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 5,
+        "Food Stuff": 5,
+        "Handicraft": 16,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Jammu and Kashmir",
+      "total_count": 25,
+      "single_state_count": 24,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 5,
+        "Food Stuff": 2,
+        "Handicraft": 18
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "total_count": 22,
+      "single_state_count": 20,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 3,
+        "Food Stuff": 3,
+        "Handicraft": 16
+      }
+    },
+    {
+      "state": "Rajasthan",
+      "total_count": 22,
+      "single_state_count": 21,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Handicraft": 18,
+        "Agricultural": 2,
+        "Food Stuff": 1,
+        "Natural Goods": 1
+      }
+    },
+    {
+      "state": "Arunachal Pradesh",
+      "total_count": 21,
+      "single_state_count": 19,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 5,
+        "Food Stuff": 1,
+        "Handicraft": 12,
+        "Manufactured": 3
+      }
+    },
+    {
+      "state": "Telangana",
+      "total_count": 19,
+      "single_state_count": 18,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 3,
+        "Food Stuff": 1,
+        "Handicraft": 15
+      }
+    },
+    {
+      "state": "Bihar",
+      "total_count": 16,
+      "single_state_count": 16,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 6,
+        "Food Stuff": 1,
+        "Handicraft": 9
+      }
+    },
+    {
+      "state": "Goa",
+      "total_count": 15,
+      "single_state_count": 15,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 12,
+        "Food Stuff": 2,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Himachal Pradesh",
+      "total_count": 11,
+      "single_state_count": 10,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 3,
+        "Handicraft": 7,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Meghalaya",
+      "total_count": 8,
+      "single_state_count": 8,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 3,
+        "Handicraft": 4,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Andaman and Nicobar Islands",
+      "total_count": 7,
+      "single_state_count": 7,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 2,
+        "Handicraft": 4,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Chhattisgarh",
+      "total_count": 7,
+      "single_state_count": 7,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 2,
+        "Handicraft": 5
+      }
+    },
+    {
+      "state": "Manipur",
+      "total_count": 7,
+      "single_state_count": 6,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 4,
+        "Handicraft": 3
+      }
+    },
+    {
+      "state": "Mizoram",
+      "total_count": 7,
+      "single_state_count": 7,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 2,
+        "Handicraft": 5
+      }
+    },
+    {
+      "state": "Nagaland",
+      "total_count": 5,
+      "single_state_count": 4,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 4,
+        "Handicraft": 1
+      }
+    },
+    {
+      "state": "Ladakh",
+      "total_count": 4,
+      "single_state_count": 4,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 2,
+        "Handicraft": 2
+      }
+    },
+    {
+      "state": "Sikkim",
+      "total_count": 4,
+      "single_state_count": 3,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 2,
+        "Manufactured": 2
+      }
+    },
+    {
+      "state": "Tripura",
+      "total_count": 4,
+      "single_state_count": 4,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 1,
+        "Food Stuff": 1,
+        "Handicraft": 2
+      }
+    },
+    {
+      "state": "Haryana",
+      "total_count": 2,
+      "single_state_count": 0,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 1,
+        "Handicraft": 1
+      }
+    },
+    {
+      "state": "Puducherry",
+      "total_count": 2,
+      "single_state_count": 2,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Handicraft": 2
+      }
+    },
+    {
+      "state": "Punjab",
+      "total_count": 2,
+      "single_state_count": 0,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 1,
+        "Handicraft": 1
+      }
+    },
+    {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "total_count": 1,
+      "single_state_count": 0,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Handicraft": 1
+      }
+    },
+    {
+      "state": "Delhi",
+      "total_count": 1,
+      "single_state_count": 0,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 1
+      }
+    },
+    {
+      "state": "Jharkhand",
+      "total_count": 1,
+      "single_state_count": 1,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Handicraft": 1
+      }
+    }
+  ],
+  "categories": [
+    {
+      "goods": "Handicraft",
+      "count": 375,
+      "sample_tags": [
+        {
+          "app_no": "998",
+          "name": "Nicobari Canoe - Hodi Craft of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "1054",
+          "name": "Nicobari Mat (Chatrai / Hileuoi) of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "1060",
+          "name": "Padauk Wood Craft of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "1061",
+          "name": "Nicobari Hut of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "28",
+          "name": "Srikalahasthi Kalamkari",
+          "states": [
+            "Andhra Pradesh"
+          ]
+        }
+      ]
+    },
+    {
+      "goods": "Agricultural",
+      "count": 225,
+      "sample_tags": [
+        {
+          "app_no": "1055",
+          "name": "Andaman Karen Musley Rice",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "1059",
+          "name": "Nguat–Kuk’–‘Khawtha’ Coconut of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "143",
+          "name": "Guntur Sannam Chilli",
+          "states": [
+            "Andhra Pradesh"
+          ]
+        },
+        {
+          "app_no": "375",
+          "name": "Arunachal Orange",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        },
+        {
+          "app_no": "803",
+          "name": "Arunachal Pradesh Khaw Tai” (Khamti Rice)",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        }
+      ]
+    },
+    {
+      "goods": "Food Stuff",
+      "count": 54,
+      "sample_tags": [
+        {
+          "app_no": "121",
+          "name": "Tirupathi Laddu",
+          "states": [
+            "Andhra Pradesh"
+          ]
+        },
+        {
+          "app_no": "433",
+          "name": "Bandar Laddu",
+          "states": [
+            "Andhra Pradesh"
+          ]
+        },
+        {
+          "app_no": "804",
+          "name": "Atreyapuram Pootharekulu",
+          "states": [
+            "Andhra Pradesh"
+          ]
+        },
+        {
+          "app_no": "809",
+          "name": "Arunachal Pradesh Yak Churpi",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        },
+        {
+          "app_no": "964",
+          "name": "Bodo Napham – Fermented Fish",
+          "states": [
+            "Assam"
+          ]
+        }
+      ]
+    },
+    {
+      "goods": "Manufactured",
+      "count": 27,
+      "sample_tags": [
+        {
+          "app_no": "1057",
+          "name": "Nicobari Tavi-i-Ngaich (Virgin Coconut Oil) of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "1004",
+          "name": "Arunachal Pradesh Adi Apong",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        },
+        {
+          "app_no": "1056",
+          "name": "Arunachal Pradesh Dao (Sword)",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        },
+        {
+          "app_no": "1069",
+          "name": "Arunachal Pradesh Marua Apo (Marua Millet Beverage)",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        },
+        {
+          "app_no": "643",
+          "name": "Judima",
+          "states": [
+            "Assam"
+          ]
+        }
+      ]
+    },
+    {
+      "goods": "Natural Goods",
+      "count": 3,
+      "sample_tags": [
+        {
+          "app_no": "1114",
+          "name": "Ambaji White Marble",
+          "states": [
+            "Gujarat"
+          ]
+        },
+        {
+          "app_no": "405",
+          "name": "Makrana Marble",
+          "states": [
+            "Rajasthan"
+          ]
+        },
+        {
+          "app_no": "557",
+          "name": "Chunar Balua Patthar",
+          "states": [
+            "Uttar Pradesh"
+          ]
+        }
+      ]
+    }
+  ],
+  "featured_tags": [
+    {
+      "sl_no": 650,
+      "app_no": "1 & 2",
+      "app_numbers": [
+        "1",
+        "2"
+      ],
+      "name": "Darjeeling Tea (word & Logo)",
+      "status": "Registered",
+      "filing_date": "2003-10-27",
+      "filing_dates": [
+        "2003-10-27"
+      ],
+      "raw_filing_date": "27.10.2003",
+      "goods": "Agricultural",
+      "raw_goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "raw_state": "West Bengal"
+    },
+    {
+      "sl_no": 164,
+      "app_no": "169",
+      "app_numbers": [
+        "169"
+      ],
+      "name": "Kolhapuri Chappal",
+      "status": "Registered",
+      "filing_date": "2009-05-04",
+      "filing_dates": [
+        "2009-05-04"
+      ],
+      "raw_filing_date": "04.05.2009",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "raw_state": "India (Karnataka & Maharashtra)"
+    },
+    {
+      "sl_no": 481,
+      "app_no": "15",
+      "app_numbers": [
+        "15"
+      ],
+      "name": "Kancheepuram Silk",
+      "status": "Registered",
+      "filing_date": "2004-10-07",
+      "filing_dates": [
+        "2004-10-07"
+      ],
+      "raw_filing_date": "07.10.2004",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "raw_state": "Tamil Nadu"
+    },
+    {
+      "sl_no": 9,
+      "app_no": "121",
+      "app_numbers": [
+        "121"
+      ],
+      "name": "Tirupathi Laddu",
+      "status": "Registered",
+      "filing_date": "2008-03-31",
+      "filing_dates": [
+        "2008-03-31"
+      ],
+      "raw_filing_date": "31.03.2008",
+      "goods": "Food Stuff",
+      "raw_goods": "Food Stuff",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 561,
+      "app_no": "99",
+      "app_numbers": [
+        "99"
+      ],
+      "name": "Banaras Brocades And Sarees",
+      "status": "Registered",
+      "filing_date": "2007-07-04",
+      "filing_dates": [
+        "2007-07-04"
+      ],
+      "raw_filing_date": "04.07.2007",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "raw_state": "Uttar Pradesh"
+    },
+    {
+      "sl_no": 169,
+      "app_no": "145",
+      "app_numbers": [
+        "145"
+      ],
+      "name": "Basmati",
+      "status": "Registered",
+      "filing_date": "2008-11-26",
+      "filing_dates": [
+        "2008-11-26"
+      ],
+      "raw_filing_date": "26.11.2008",
+      "goods": "Agricultural",
+      "raw_goods": "Agricultural",
+      "states": [
+        "Punjab",
+        "Haryana",
+        "Himachal Pradesh",
+        "Delhi",
+        "Uttarakhand",
+        "Uttar Pradesh",
+        "Jammu and Kashmir"
+      ],
+      "raw_state": "India (Punjab / Haryana / Himachal Pradesh / Delhi / Uttarkhand / Uttar Pradesh / Jammu & Kashmir)"
+    },
+    {
+      "sl_no": 319,
+      "app_no": "139, 379 & 497",
+      "app_numbers": [
+        "139",
+        "379",
+        "497"
+      ],
+      "name": "Alphonso",
+      "status": "Registered",
+      "filing_date": "2008-09-22",
+      "filing_dates": [
+        "2008-09-22"
+      ],
+      "raw_filing_date": "22.09.2008",
+      "goods": "Agricultural",
+      "raw_goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "raw_state": "Maharashtra"
+    },
+    {
+      "sl_no": 1,
+      "app_no": "1055",
+      "app_numbers": [
+        "1055"
+      ],
+      "name": "Andaman Karen Musley Rice",
+      "status": "Registered",
+      "filing_date": "2023-02-03",
+      "filing_dates": [
+        "2023-02-03"
+      ],
+      "raw_filing_date": "03.02.2023",
+      "goods": "Agricultural",
+      "raw_goods": "Agricultural",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "raw_state": "Andaman and Nicobar Islands"
+    },
+    {
+      "sl_no": 2,
+      "app_no": "1059",
+      "app_numbers": [
+        "1059"
+      ],
+      "name": "Nguat–Kuk’–‘Khawtha’ Coconut of Andaman & Nicobar",
+      "status": "Registered",
+      "filing_date": "2023-02-20",
+      "filing_dates": [
+        "2023-02-20"
+      ],
+      "raw_filing_date": "20.02.2023",
+      "goods": "Agricultural",
+      "raw_goods": "Agricultural",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "raw_state": "Andaman and Nicobar Islands"
+    },
+    {
+      "sl_no": 3,
+      "app_no": "998",
+      "app_numbers": [
+        "998"
+      ],
+      "name": "Nicobari Canoe - Hodi Craft of Andaman & Nicobar",
+      "status": "Registered",
+      "filing_date": "2022-10-26",
+      "filing_dates": [
+        "2022-10-26"
+      ],
+      "raw_filing_date": "26.10.2022",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "raw_state": "Andaman and Nicobar Islands"
+    },
+    {
+      "sl_no": 4,
+      "app_no": "1054",
+      "app_numbers": [
+        "1054"
+      ],
+      "name": "Nicobari Mat (Chatrai / Hileuoi) of Andaman & Nicobar",
+      "status": "Registered",
+      "filing_date": "2023-02-03",
+      "filing_dates": [
+        "2023-02-03"
+      ],
+      "raw_filing_date": "03.02.2023",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "raw_state": "Andaman and Nicobar Islands"
+    },
+    {
+      "sl_no": 5,
+      "app_no": "1060",
+      "app_numbers": [
+        "1060"
+      ],
+      "name": "Padauk Wood Craft of Andaman & Nicobar",
+      "status": "Registered",
+      "filing_date": "2023-02-20",
+      "filing_dates": [
+        "2023-02-20"
+      ],
+      "raw_filing_date": "20.02.2023",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "raw_state": "Andaman and Nicobar Islands"
+    },
+    {
+      "sl_no": 6,
+      "app_no": "1061",
+      "app_numbers": [
+        "1061"
+      ],
+      "name": "Nicobari Hut of Andaman & Nicobar",
+      "status": "Registered",
+      "filing_date": "2023-02-22",
+      "filing_dates": [
+        "2023-02-22"
+      ],
+      "raw_filing_date": "22.02.2023",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "raw_state": "Andaman and Nicobar Islands"
+    },
+    {
+      "sl_no": 7,
+      "app_no": "1057",
+      "app_numbers": [
+        "1057"
+      ],
+      "name": "Nicobari Tavi-i-Ngaich (Virgin Coconut Oil) of Andaman & Nicobar",
+      "status": "Registered",
+      "filing_date": "2023-02-08",
+      "filing_dates": [
+        "2023-02-08"
+      ],
+      "raw_filing_date": "08.02.2023",
+      "goods": "Manufactured",
+      "raw_goods": "Manufactured",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "raw_state": "Andaman and Nicobar Islands"
+    },
+    {
+      "sl_no": 8,
+      "app_no": "143",
+      "app_numbers": [
+        "143"
+      ],
+      "name": "Guntur Sannam Chilli",
+      "status": "Registered",
+      "filing_date": "2008-10-29",
+      "filing_dates": [
+        "2008-10-29"
+      ],
+      "raw_filing_date": "29.10.2008",
+      "goods": "Agricultural",
+      "raw_goods": "Agricultural",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 10,
+      "app_no": "433",
+      "app_numbers": [
+        "433"
+      ],
+      "name": "Bandar Laddu",
+      "status": "Registered",
+      "filing_date": "2013-07-29",
+      "filing_dates": [
+        "2013-07-29"
+      ],
+      "raw_filing_date": "29.07.2013",
+      "goods": "Food Stuff",
+      "raw_goods": "Food Stuff",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 11,
+      "app_no": "804",
+      "app_numbers": [
+        "804"
+      ],
+      "name": "Atreyapuram Pootharekulu",
+      "status": "Registered",
+      "filing_date": "2021-12-13",
+      "filing_dates": [
+        "2021-12-13"
+      ],
+      "raw_filing_date": "13.12.2021",
+      "goods": "Food Stuff",
+      "raw_goods": "Food Stuff",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 12,
+      "app_no": "28",
+      "app_numbers": [
+        "28"
+      ],
+      "name": "Srikalahasthi Kalamkari",
+      "status": "Registered",
+      "filing_date": "2005-03-16",
+      "filing_dates": [
+        "2005-03-16"
+      ],
+      "raw_filing_date": "16.03.2005",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 13,
+      "app_no": "44",
+      "app_numbers": [
+        "44"
+      ],
+      "name": "Kondapalli Bommalu",
+      "status": "Registered",
+      "filing_date": "2005-11-10",
+      "filing_dates": [
+        "2005-11-10"
+      ],
+      "raw_filing_date": "10.11.2005",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 14,
+      "app_no": "89",
+      "app_numbers": [
+        "89"
+      ],
+      "name": "Budithi Bell & Brass Metal Craft",
+      "status": "Registered",
+      "filing_date": "2007-04-16",
+      "filing_dates": [
+        "2007-04-16"
+      ],
+      "raw_filing_date": "16.04.2007",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 15,
+      "app_no": "90",
+      "app_numbers": [
+        "90"
+      ],
+      "name": "Machilipatnam Kalamkari",
+      "status": "Registered",
+      "filing_date": "2007-04-16",
+      "filing_dates": [
+        "2007-04-16"
+      ],
+      "raw_filing_date": "16.04.2007",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 16,
+      "app_no": "107",
+      "app_numbers": [
+        "107"
+      ],
+      "name": "Andhra Pradesh Leather Puppetry",
+      "status": "Registered",
+      "filing_date": "2007-08-01",
+      "filing_dates": [
+        "2007-08-01"
+      ],
+      "raw_filing_date": "01.08.2007",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 17,
+      "app_no": "122",
+      "app_numbers": [
+        "122"
+      ],
+      "name": "Uppada Jamdani Sarees",
+      "status": "Registered",
+      "filing_date": "2008-04-10",
+      "filing_dates": [
+        "2008-04-10"
+      ],
+      "raw_filing_date": "10.04.2008",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 18,
+      "app_no": "189",
+      "app_numbers": [
+        "189"
+      ],
+      "name": "Venkatagiri Sarees",
+      "status": "Registered",
+      "filing_date": "2009-11-13",
+      "filing_dates": [
+        "2009-11-13"
+      ],
+      "raw_filing_date": "13.11.2009",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    },
+    {
+      "sl_no": 19,
+      "app_no": "198",
+      "app_numbers": [
+        "198"
+      ],
+      "name": "Mangalagiri Sarees And Fabrics",
+      "status": "Registered",
+      "filing_date": "2010-02-26",
+      "filing_dates": [
+        "2010-02-26"
+      ],
+      "raw_filing_date": "26.02.2010",
+      "goods": "Handicraft",
+      "raw_goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "raw_state": "Andhra Pradesh"
+    }
+  ]
+}
