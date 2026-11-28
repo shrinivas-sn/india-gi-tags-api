@@ -1,0 +1,22 @@
+{
+  "source_name": "IP India Geographical Indications Registry",
+  "source_url": "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf",
+  "source_page_url": "https://ipindia.gov.in/geographical-indications-track-application-list-of-registered-geographical-indications-and-authorised-users-part-a-register-list-of-registered-gi-of-india",
+  "attribution": "Office of the Controller General of Patents, Designs and Trade Marks, Government of India (ipindia.gov.in)",
+  "source_sha256": "e401f55dc35b29f88f2b984417fdaebd1dcbfe89b93486bd6c6885987d4f50fa",
+  "source_bytes": 193497,
+  "source_last_modified": "Sat, 14 Nov 2026 20:01:30 GMT",
+  "source_etag": "\"6af8be1a-2f3d9\"",
+  "fetched_at": "2026-11-28T12:57:51.049Z",
+  "count": 684,
+  "state_count": 34,
+  "goods_counts": {
+    "Agricultural": 225,
+    "Handicraft": 375,
+    "Manufactured": 27,
+    "Food Stuff": 54,
+    "Natural Goods": 3
+  },
+  "earliest_filing_date": "2003-10-27",
+  "latest_filing_date": "2027-02-27"
+}

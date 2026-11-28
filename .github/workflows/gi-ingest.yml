@@ -1,0 +1,44 @@
+name: GI Registry Ingest
+
+on:
+  schedule:
+    - cron: '15 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install poppler-utils
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Fetch and parse latest IP India GI PDF
+        run: npm run ingest
+
+      - name: Run tests
+        run: npm test
+
+      - name: Commit updated data if changed
+        run: |
+          if git status --porcelain data/gi/ | grep -q .; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add data/gi/
+            git commit -m "data: update GI registry snapshot"
+            git push
+          else
+            echo "No changes in IP India GI registry."
+          fi
