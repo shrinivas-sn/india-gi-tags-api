@@ -45,7 +45,7 @@
     "targets": [
       {
         "repo": "public-apis/public-apis",
-        "pr": 9607,
+        "pr": null,
         "row": {
           "title": "India GI Tags",
           "url": "https://india-gi-tags-api.vercel.app/docs",
