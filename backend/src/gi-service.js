@@ -169,6 +169,9 @@ export class GiService {
       const sl = Number.parseInt(target, 10);
       found = this.tags.find((t) => t.sl_no === sl);
     } else {
+      if (!/^\d+[A-Za-z]?$/.test(target)) {
+        throw new ApiError(400, 'INVALID_PARAM', 'app_no must be numeric');
+      }
       const norm = target.toLowerCase();
       found = this.tags.find(
         (t) => t.app_no.toLowerCase() === norm || t.app_numbers.some((num) => num.toLowerCase() === norm),

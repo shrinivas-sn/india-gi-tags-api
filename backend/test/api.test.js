@@ -104,6 +104,16 @@ test('GET /v1/gi/:appNo looks up exact and compound application numbers and retu
   });
 });
 
+test('GET /v1/gi/abc returns 400 INVALID_PARAM', async () => {
+  await withServer({}, async (baseUrl) => {
+    const res = await fetch(`${baseUrl}/v1/gi/abc`);
+    assert.equal(res.status, 400);
+    const body = await res.json();
+    assert.equal(body.success, false);
+    assert.equal(body.error.code, 'INVALID_PARAM');
+  });
+});
+
 test('GET /v1/states, /v1/categories, and /v1/meta return aggregated registry views', async () => {
   await withServer({}, async (baseUrl) => {
     const statesRes = await fetch(`${baseUrl}/v1/states`);
