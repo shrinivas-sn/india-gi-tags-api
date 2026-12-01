@@ -95,3 +95,9 @@ npm run ingest
 Data is sourced from the **Office of the Controller General of Patents, Designs and Trade Marks (CGPDTM), Government of India** ([ipindia.gov.in](https://ipindia.gov.in)) under IP India's copyright policy permitting free reproduction with attribution.
 
 Source code in this repository is licensed under the MIT License.
+
+## Licence
+
+Code: MIT (see LICENSE). Data: Government of India public information reuse policy (ipindia.gov.in/copyright-policy): free reproduction in any format with attribution
+
+Attribution: Office of the Controller General of Patents, Designs and Trade Marks, Government of India (ipindia.gov.in)
