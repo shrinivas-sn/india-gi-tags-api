@@ -122,6 +122,13 @@ export default function DocsPage() {
           with attribution: <em>{SOURCE_AUTHORITY}</em>.
         </p>
       </section>
+      <section className="panel">
+        <h2>Machine-Readable Specifications</h2>
+        <p>
+          Download the <a href="/openapi.json">OpenAPI 3.1 specification</a> (<code>/openapi.json</code>) or the{' '}
+          <a href="/llms.txt">LLMs index</a> (<code>/llms.txt</code>).
+        </p>
+      </section>
     </div>
   );
 }
