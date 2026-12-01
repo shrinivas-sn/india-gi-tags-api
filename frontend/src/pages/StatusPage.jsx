@@ -3,6 +3,13 @@ import StatusBadge from '../components/StatusBadge';
 import snapshot from '../generated/snapshot.json';
 import { apiGet } from '../lib/api';
 
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function formatDisplayDate(value) {
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return String(value || '');
+  return `${String(d.getUTCDate()).padStart(2, '0')} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+}
+
 export default function StatusPage() {
   const [meta, setMeta] = useState(snapshot.meta);
   const [healthStatus, setHealthStatus] = useState('checking');
@@ -26,6 +33,7 @@ export default function StatusPage() {
       <p className="hero-lead">
         Live check of the <code>/health</code> and <code>/v1/meta</code> endpoints plus cryptographic provenance for the IP India PDF snapshot.
       </p>
+          <p style={{ fontSize: '0.88rem', opacity: 0.78, margin: '4px 0 0' }}>{`Last updated: ${formatDisplayDate(meta.fetched_at)}`}</p>
 
       {error && (
         <div className="error-box" role="alert">
