@@ -11,6 +11,7 @@ import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
 import PlaygroundPage from './pages/PlaygroundPage';
 import StatusPage from './pages/StatusPage';
+import AboutPage from './pages/AboutPage';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -52,6 +53,7 @@ export function AppContent() {
             <Route path="/guides" element={<GuidesPage />} />
             <Route path="/guides/:id" element={<GuidesPage />} />
             <Route path="/status" element={<StatusPage />} />
+            <Route path="/about" element={<AboutPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </ErrorBoundary>

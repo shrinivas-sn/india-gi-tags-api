@@ -23,6 +23,9 @@ export default function Navbar({ healthStatus }) {
           <NavLink className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`} to="/guides">
             Guides
           </NavLink>
+          <NavLink className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`} to="/about">
+            About
+          </NavLink>
           <NavLink className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`} to="/status">
             Status
           </NavLink>

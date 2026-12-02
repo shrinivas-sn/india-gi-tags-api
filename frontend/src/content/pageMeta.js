@@ -24,6 +24,11 @@ export const PAGE_META = {
     description:
       'Live API health, IP India source PDF SHA-256 checksum, Last-Modified date, and total registered GI tag counts.',
   },
+  '/about': {
+    title: 'About India GI Tags API — purpose, creator & contact',
+    description:
+      'Why the India GI Tags API exists, who built it, how the IP India GI PDF is parsed, and how to report issues.',
+  },
 };
 
 export const NOT_FOUND_META = {
