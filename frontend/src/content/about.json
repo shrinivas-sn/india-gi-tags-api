@@ -1,0 +1,12 @@
+{
+  "summary": "Why the India GI Tags API exists: IP India's register of Geographical Indications as searchable JSON, who built it, and how to report issues.",
+  "problem": "IP India publishes the list of registered Geographical Indications as a PDF. Finding every GI from a state, or every handicraft GI, means reading that PDF, and products registered for more than one state are easy to miss.",
+  "whyBuilt": "I built this API so apps, researchers and sellers can search registered GIs by state, goods class and name with one keyless request, with shared multi-state registrations matched correctly.",
+  "audiences": [
+    "Developers of tourism, craft and e-commerce apps",
+    "Researchers and students of Indian heritage products",
+    "Journalists and content writers"
+  ],
+  "howMade": "A weekly job downloads IP India's State-wise Registered GI PDF, parses each registration, and records the file's checksum and headers so every change can be traced.",
+  "updated": "2026-12-02"
+}

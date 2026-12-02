@@ -101,3 +101,9 @@ Source code in this repository is licensed under the MIT License.
 Code: MIT (see LICENSE). Data: Government of India public information reuse policy (ipindia.gov.in/copyright-policy): free reproduction in any format with attribution
 
 Attribution: Office of the Controller General of Patents, Designs and Trade Marks, Government of India (ipindia.gov.in)
+
+<!-- identity:start -->
+## Built by
+
+Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-gi-tags-api.vercel.app/about).
+<!-- identity:end -->
