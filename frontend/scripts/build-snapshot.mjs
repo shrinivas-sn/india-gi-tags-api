@@ -47,4 +47,29 @@ const snapshot = {
 
 await fs.mkdir(path.dirname(outPath), { recursive: true });
 await fs.writeFile(outPath, JSON.stringify(snapshot, null, 2) + '\n');
+
+const fullList = {
+  meta: {
+    attribution: gi.meta.attribution,
+    source_last_modified: gi.meta.source_last_modified,
+    count: gi.meta.count,
+    state_count: gi.meta.state_count,
+    goods_counts: gi.meta.goods_counts,
+  },
+  states,
+  categories,
+  tags: gi.tags.map((t) => ({
+    sl_no: t.sl_no,
+    app_no: t.app_no,
+    name: t.name,
+    goods: t.goods,
+    states: t.states,
+    filing_date: t.filing_date,
+  })),
+};
+
+await fs.writeFile(
+  path.join(frontendDir, 'src', 'generated', 'gi-tag-list.json'),
+  JSON.stringify(fullList, null, 2) + '\n',
+);
 console.log(`[snapshot] Wrote ${featured.length} featured tags, ${states.length} states, ${categories.length} categories.`);

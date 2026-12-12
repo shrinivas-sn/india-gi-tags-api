@@ -9,6 +9,11 @@ export const PAGE_META = {
     description:
       'Endpoints, query parameters, error codes, rate limits, and JSON examples for the free, keyless India GI Tags API.',
   },
+  '/gi-tag-list': {
+    title: 'GI Tag List of India — State Wise, All Registered GIs',
+    description:
+      'State-wise list of every registered GI tag in India from the IP India register, with goods class and registration details. Free.',
+  },
   '/playground': {
     title: 'Playground | India GI Tags API',
     description:

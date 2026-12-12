@@ -1,0 +1,7447 @@
+{
+  "meta": {
+    "attribution": "Office of the Controller General of Patents, Designs and Trade Marks, Government of India (ipindia.gov.in)",
+    "source_last_modified": "Sat, 14 Nov 2026 20:01:30 GMT",
+    "count": 684,
+    "state_count": 34,
+    "goods_counts": {
+      "Agricultural": 225,
+      "Handicraft": 375,
+      "Manufactured": 27,
+      "Food Stuff": 54,
+      "Natural Goods": 3
+    }
+  },
+  "states": [
+    {
+      "state": "Uttar Pradesh",
+      "total_count": 81,
+      "single_state_count": 78,
+      "shared_count": 3,
+      "goods_breakdown": {
+        "Agricultural": 14,
+        "Food Stuff": 6,
+        "Handicraft": 56,
+        "Manufactured": 4,
+        "Natural Goods": 1
+      }
+    },
+    {
+      "state": "Tamil Nadu",
+      "total_count": 76,
+      "single_state_count": 74,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 25,
+        "Food Stuff": 9,
+        "Handicraft": 40,
+        "Manufactured": 2
+      }
+    },
+    {
+      "state": "Maharashtra",
+      "total_count": 55,
+      "single_state_count": 52,
+      "shared_count": 3,
+      "goods_breakdown": {
+        "Handicraft": 14,
+        "Agricultural": 38,
+        "Food Stuff": 2,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Karnataka",
+      "total_count": 49,
+      "single_state_count": 45,
+      "shared_count": 4,
+      "goods_breakdown": {
+        "Handicraft": 21,
+        "Agricultural": 24,
+        "Food Stuff": 1,
+        "Manufactured": 3
+      }
+    },
+    {
+      "state": "Assam",
+      "total_count": 42,
+      "single_state_count": 40,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 12,
+        "Food Stuff": 3,
+        "Handicraft": 23,
+        "Manufactured": 4
+      }
+    },
+    {
+      "state": "Kerala",
+      "total_count": 41,
+      "single_state_count": 37,
+      "shared_count": 4,
+      "goods_breakdown": {
+        "Agricultural": 23,
+        "Food Stuff": 2,
+        "Handicraft": 16
+      }
+    },
+    {
+      "state": "West Bengal",
+      "total_count": 36,
+      "single_state_count": 35,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 11,
+        "Food Stuff": 9,
+        "Handicraft": 16
+      }
+    },
+    {
+      "state": "Gujarat",
+      "total_count": 30,
+      "single_state_count": 29,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 4,
+        "Handicraft": 24,
+        "Natural Goods": 1,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Madhya Pradesh",
+      "total_count": 30,
+      "single_state_count": 27,
+      "shared_count": 3,
+      "goods_breakdown": {
+        "Agricultural": 7,
+        "Food Stuff": 3,
+        "Handicraft": 19,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Uttarakhand",
+      "total_count": 29,
+      "single_state_count": 28,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 17,
+        "Food Stuff": 2,
+        "Handicraft": 9,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Odisha",
+      "total_count": 27,
+      "single_state_count": 26,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 5,
+        "Food Stuff": 5,
+        "Handicraft": 16,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Jammu and Kashmir",
+      "total_count": 25,
+      "single_state_count": 24,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 5,
+        "Food Stuff": 2,
+        "Handicraft": 18
+      }
+    },
+    {
+      "state": "Andhra Pradesh",
+      "total_count": 22,
+      "single_state_count": 20,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 3,
+        "Food Stuff": 3,
+        "Handicraft": 16
+      }
+    },
+    {
+      "state": "Rajasthan",
+      "total_count": 22,
+      "single_state_count": 21,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Handicraft": 18,
+        "Agricultural": 2,
+        "Food Stuff": 1,
+        "Natural Goods": 1
+      }
+    },
+    {
+      "state": "Arunachal Pradesh",
+      "total_count": 21,
+      "single_state_count": 19,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 5,
+        "Food Stuff": 1,
+        "Handicraft": 12,
+        "Manufactured": 3
+      }
+    },
+    {
+      "state": "Telangana",
+      "total_count": 19,
+      "single_state_count": 18,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 3,
+        "Food Stuff": 1,
+        "Handicraft": 15
+      }
+    },
+    {
+      "state": "Bihar",
+      "total_count": 16,
+      "single_state_count": 16,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 6,
+        "Food Stuff": 1,
+        "Handicraft": 9
+      }
+    },
+    {
+      "state": "Goa",
+      "total_count": 15,
+      "single_state_count": 15,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 12,
+        "Food Stuff": 2,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Himachal Pradesh",
+      "total_count": 11,
+      "single_state_count": 10,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 3,
+        "Handicraft": 7,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Meghalaya",
+      "total_count": 8,
+      "single_state_count": 8,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 3,
+        "Handicraft": 4,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Andaman and Nicobar Islands",
+      "total_count": 7,
+      "single_state_count": 7,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 2,
+        "Handicraft": 4,
+        "Manufactured": 1
+      }
+    },
+    {
+      "state": "Chhattisgarh",
+      "total_count": 7,
+      "single_state_count": 7,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 2,
+        "Handicraft": 5
+      }
+    },
+    {
+      "state": "Manipur",
+      "total_count": 7,
+      "single_state_count": 6,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 4,
+        "Handicraft": 3
+      }
+    },
+    {
+      "state": "Mizoram",
+      "total_count": 7,
+      "single_state_count": 7,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 2,
+        "Handicraft": 5
+      }
+    },
+    {
+      "state": "Nagaland",
+      "total_count": 5,
+      "single_state_count": 4,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 4,
+        "Handicraft": 1
+      }
+    },
+    {
+      "state": "Ladakh",
+      "total_count": 4,
+      "single_state_count": 4,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 2,
+        "Handicraft": 2
+      }
+    },
+    {
+      "state": "Sikkim",
+      "total_count": 4,
+      "single_state_count": 3,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 2,
+        "Manufactured": 2
+      }
+    },
+    {
+      "state": "Tripura",
+      "total_count": 4,
+      "single_state_count": 4,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Agricultural": 1,
+        "Food Stuff": 1,
+        "Handicraft": 2
+      }
+    },
+    {
+      "state": "Haryana",
+      "total_count": 2,
+      "single_state_count": 0,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 1,
+        "Handicraft": 1
+      }
+    },
+    {
+      "state": "Puducherry",
+      "total_count": 2,
+      "single_state_count": 2,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Handicraft": 2
+      }
+    },
+    {
+      "state": "Punjab",
+      "total_count": 2,
+      "single_state_count": 0,
+      "shared_count": 2,
+      "goods_breakdown": {
+        "Agricultural": 1,
+        "Handicraft": 1
+      }
+    },
+    {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "total_count": 1,
+      "single_state_count": 0,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Handicraft": 1
+      }
+    },
+    {
+      "state": "Delhi",
+      "total_count": 1,
+      "single_state_count": 0,
+      "shared_count": 1,
+      "goods_breakdown": {
+        "Agricultural": 1
+      }
+    },
+    {
+      "state": "Jharkhand",
+      "total_count": 1,
+      "single_state_count": 1,
+      "shared_count": 0,
+      "goods_breakdown": {
+        "Handicraft": 1
+      }
+    }
+  ],
+  "categories": [
+    {
+      "goods": "Handicraft",
+      "count": 375,
+      "sample_tags": [
+        {
+          "app_no": "998",
+          "name": "Nicobari Canoe - Hodi Craft of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "1054",
+          "name": "Nicobari Mat (Chatrai / Hileuoi) of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "1060",
+          "name": "Padauk Wood Craft of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "1061",
+          "name": "Nicobari Hut of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "28",
+          "name": "Srikalahasthi Kalamkari",
+          "states": [
+            "Andhra Pradesh"
+          ]
+        }
+      ]
+    },
+    {
+      "goods": "Agricultural",
+      "count": 225,
+      "sample_tags": [
+        {
+          "app_no": "1055",
+          "name": "Andaman Karen Musley Rice",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "1059",
+          "name": "Nguat–Kuk’–‘Khawtha’ Coconut of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "143",
+          "name": "Guntur Sannam Chilli",
+          "states": [
+            "Andhra Pradesh"
+          ]
+        },
+        {
+          "app_no": "375",
+          "name": "Arunachal Orange",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        },
+        {
+          "app_no": "803",
+          "name": "Arunachal Pradesh Khaw Tai” (Khamti Rice)",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        }
+      ]
+    },
+    {
+      "goods": "Food Stuff",
+      "count": 54,
+      "sample_tags": [
+        {
+          "app_no": "121",
+          "name": "Tirupathi Laddu",
+          "states": [
+            "Andhra Pradesh"
+          ]
+        },
+        {
+          "app_no": "433",
+          "name": "Bandar Laddu",
+          "states": [
+            "Andhra Pradesh"
+          ]
+        },
+        {
+          "app_no": "804",
+          "name": "Atreyapuram Pootharekulu",
+          "states": [
+            "Andhra Pradesh"
+          ]
+        },
+        {
+          "app_no": "809",
+          "name": "Arunachal Pradesh Yak Churpi",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        },
+        {
+          "app_no": "964",
+          "name": "Bodo Napham – Fermented Fish",
+          "states": [
+            "Assam"
+          ]
+        }
+      ]
+    },
+    {
+      "goods": "Manufactured",
+      "count": 27,
+      "sample_tags": [
+        {
+          "app_no": "1057",
+          "name": "Nicobari Tavi-i-Ngaich (Virgin Coconut Oil) of Andaman & Nicobar",
+          "states": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "app_no": "1004",
+          "name": "Arunachal Pradesh Adi Apong",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        },
+        {
+          "app_no": "1056",
+          "name": "Arunachal Pradesh Dao (Sword)",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        },
+        {
+          "app_no": "1069",
+          "name": "Arunachal Pradesh Marua Apo (Marua Millet Beverage)",
+          "states": [
+            "Arunachal Pradesh"
+          ]
+        },
+        {
+          "app_no": "643",
+          "name": "Judima",
+          "states": [
+            "Assam"
+          ]
+        }
+      ]
+    },
+    {
+      "goods": "Natural Goods",
+      "count": 3,
+      "sample_tags": [
+        {
+          "app_no": "1114",
+          "name": "Ambaji White Marble",
+          "states": [
+            "Gujarat"
+          ]
+        },
+        {
+          "app_no": "405",
+          "name": "Makrana Marble",
+          "states": [
+            "Rajasthan"
+          ]
+        },
+        {
+          "app_no": "557",
+          "name": "Chunar Balua Patthar",
+          "states": [
+            "Uttar Pradesh"
+          ]
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "sl_no": 1,
+      "app_no": "1055",
+      "name": "Andaman Karen Musley Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "filing_date": "2023-02-03"
+    },
+    {
+      "sl_no": 2,
+      "app_no": "1059",
+      "name": "Nguat–Kuk’–‘Khawtha’ Coconut of Andaman & Nicobar",
+      "goods": "Agricultural",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "filing_date": "2023-02-20"
+    },
+    {
+      "sl_no": 3,
+      "app_no": "998",
+      "name": "Nicobari Canoe - Hodi Craft of Andaman & Nicobar",
+      "goods": "Handicraft",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "filing_date": "2022-10-26"
+    },
+    {
+      "sl_no": 4,
+      "app_no": "1054",
+      "name": "Nicobari Mat (Chatrai / Hileuoi) of Andaman & Nicobar",
+      "goods": "Handicraft",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "filing_date": "2023-02-03"
+    },
+    {
+      "sl_no": 5,
+      "app_no": "1060",
+      "name": "Padauk Wood Craft of Andaman & Nicobar",
+      "goods": "Handicraft",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "filing_date": "2023-02-20"
+    },
+    {
+      "sl_no": 6,
+      "app_no": "1061",
+      "name": "Nicobari Hut of Andaman & Nicobar",
+      "goods": "Handicraft",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "filing_date": "2023-02-22"
+    },
+    {
+      "sl_no": 7,
+      "app_no": "1057",
+      "name": "Nicobari Tavi-i-Ngaich (Virgin Coconut Oil) of Andaman & Nicobar",
+      "goods": "Manufactured",
+      "states": [
+        "Andaman and Nicobar Islands"
+      ],
+      "filing_date": "2023-02-08"
+    },
+    {
+      "sl_no": 8,
+      "app_no": "143",
+      "name": "Guntur Sannam Chilli",
+      "goods": "Agricultural",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2008-10-29"
+    },
+    {
+      "sl_no": 9,
+      "app_no": "121",
+      "name": "Tirupathi Laddu",
+      "goods": "Food Stuff",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2008-03-31"
+    },
+    {
+      "sl_no": 10,
+      "app_no": "433",
+      "name": "Bandar Laddu",
+      "goods": "Food Stuff",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2013-07-29"
+    },
+    {
+      "sl_no": 11,
+      "app_no": "804",
+      "name": "Atreyapuram Pootharekulu",
+      "goods": "Food Stuff",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2021-12-13"
+    },
+    {
+      "sl_no": 12,
+      "app_no": "28",
+      "name": "Srikalahasthi Kalamkari",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2005-03-16"
+    },
+    {
+      "sl_no": 13,
+      "app_no": "44",
+      "name": "Kondapalli Bommalu",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2005-11-10"
+    },
+    {
+      "sl_no": 14,
+      "app_no": "89",
+      "name": "Budithi Bell & Brass Metal Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2007-04-16"
+    },
+    {
+      "sl_no": 15,
+      "app_no": "90",
+      "name": "Machilipatnam Kalamkari",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2007-04-16"
+    },
+    {
+      "sl_no": 16,
+      "app_no": "107",
+      "name": "Andhra Pradesh Leather Puppetry",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2007-08-01"
+    },
+    {
+      "sl_no": 17,
+      "app_no": "122",
+      "name": "Uppada Jamdani Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2008-04-10"
+    },
+    {
+      "sl_no": 18,
+      "app_no": "189",
+      "name": "Venkatagiri Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2009-11-13"
+    },
+    {
+      "sl_no": 19,
+      "app_no": "198",
+      "name": "Mangalagiri Sarees And Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2010-02-26"
+    },
+    {
+      "sl_no": 20,
+      "app_no": "203",
+      "name": "Bobbili Veena",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2010-03-24"
+    },
+    {
+      "sl_no": 21,
+      "app_no": "215",
+      "name": "Dharmavaram Handloom Pattu Sarees And Paavadas",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2010-08-02"
+    },
+    {
+      "sl_no": 22,
+      "app_no": "481",
+      "name": "Durgi Stone Carvings",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2014-05-01"
+    },
+    {
+      "sl_no": 23,
+      "app_no": "482",
+      "name": "Etikoppaka Toys",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2014-05-01"
+    },
+    {
+      "sl_no": 24,
+      "app_no": "522",
+      "name": "Udayagiri Wooden Cutlery",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2015-03-06"
+    },
+    {
+      "sl_no": 25,
+      "app_no": "524",
+      "name": "Allagadda Stone Carving",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2015-03-06"
+    },
+    {
+      "sl_no": 26,
+      "app_no": "713",
+      "name": "Narasapur Crochet Lace Products",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2020-10-12"
+    },
+    {
+      "sl_no": 27,
+      "app_no": "1049",
+      "name": "Ponduru Khadi",
+      "goods": "Handicraft",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2023-01-31"
+    },
+    {
+      "sl_no": 28,
+      "app_no": "375",
+      "name": "Arunachal Orange",
+      "goods": "Agricultural",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2012-01-27"
+    },
+    {
+      "sl_no": 29,
+      "app_no": "803",
+      "name": "Arunachal Pradesh Khaw Tai” (Khamti Rice)",
+      "goods": "Agricultural",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2021-12-13"
+    },
+    {
+      "sl_no": 30,
+      "app_no": "855",
+      "name": "Arunachal Pradesh Adi Kekir (Ginger)",
+      "goods": "Agricultural",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-03-15"
+    },
+    {
+      "sl_no": 31,
+      "app_no": "1068",
+      "name": "Arunachal Pradesh Angnyat Millet",
+      "goods": "Agricultural",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2023-03-31"
+    },
+    {
+      "sl_no": 32,
+      "app_no": "809",
+      "name": "Arunachal Pradesh Yak Churpi",
+      "goods": "Food Stuff",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2021-12-28"
+    },
+    {
+      "sl_no": 33,
+      "app_no": "625",
+      "name": "Idu Mishmi Textiles",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2018-10-09"
+    },
+    {
+      "sl_no": 34,
+      "app_no": "810",
+      "name": "Arunachal Pradesh Tangsa Textile Product",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-01-04"
+    },
+    {
+      "sl_no": 35,
+      "app_no": "848",
+      "name": "Arunachal Pradesh Handmade Carpet",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-03-07"
+    },
+    {
+      "sl_no": 36,
+      "app_no": "849",
+      "name": "Arunachal Pradesh Wancho Wooden Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-03-08"
+    },
+    {
+      "sl_no": 37,
+      "app_no": "808",
+      "name": "Arunachal Pradesh Apatani Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2021-12-24"
+    },
+    {
+      "sl_no": 38,
+      "app_no": "811",
+      "name": "Arunachal Pradesh Monpa Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-01-05"
+    },
+    {
+      "sl_no": 39,
+      "app_no": "854",
+      "name": "Arunachal Pradesh Nyishi Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-03-15"
+    },
+    {
+      "sl_no": 40,
+      "app_no": "861",
+      "name": "Arunachal Pradesh Monpa Handmade Paper",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-03-29"
+    },
+    {
+      "sl_no": 41,
+      "app_no": "934",
+      "name": "Arunachal Pradesh Adi Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-07-29"
+    },
+    {
+      "sl_no": 42,
+      "app_no": "938",
+      "name": "Arunachal Pradesh Galo Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-08-10"
+    },
+    {
+      "sl_no": 43,
+      "app_no": "1070",
+      "name": "Arunachal Pradesh Tai Khamti Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2023-03-31"
+    },
+    {
+      "sl_no": 44,
+      "app_no": "1004",
+      "name": "Arunachal Pradesh Adi Apong",
+      "goods": "Manufactured",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-10-26"
+    },
+    {
+      "sl_no": 45,
+      "app_no": "1056",
+      "name": "Arunachal Pradesh Dao (Sword)",
+      "goods": "Manufactured",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2023-02-08"
+    },
+    {
+      "sl_no": 46,
+      "app_no": "1069",
+      "name": "Arunachal Pradesh Marua Apo (Marua Millet Beverage)",
+      "goods": "Manufactured",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2023-03-31"
+    },
+    {
+      "sl_no": 47,
+      "app_no": "115 & 118",
+      "name": "Assam (Orthodox)",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2007-11-19"
+    },
+    {
+      "sl_no": 48,
+      "app_no": "435",
+      "name": "Assam Karbi Anglong Ginger",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2013-08-29"
+    },
+    {
+      "sl_no": 49,
+      "app_no": "438",
+      "name": "Tezpur Litchi",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2013-08-29"
+    },
+    {
+      "sl_no": 50,
+      "app_no": "439",
+      "name": "Joha Rice of Assam",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2013-09-10"
+    },
+    {
+      "sl_no": 51,
+      "app_no": "558",
+      "name": "Boka Chaul",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2016-07-25"
+    },
+    {
+      "sl_no": 52,
+      "app_no": "572",
+      "name": "Chokuwa Rice of Assam",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2016-12-14"
+    },
+    {
+      "sl_no": 53,
+      "app_no": "609",
+      "name": "Kaji Nemu",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2018-01-05"
+    },
+    {
+      "sl_no": 54,
+      "app_no": "963",
+      "name": "Bodo Keradapini",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 55,
+      "app_no": "971",
+      "name": "Bodo Gongar Dunjia",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 56,
+      "app_no": "975",
+      "name": "Bodo Khardwi",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 57,
+      "app_no": "976",
+      "name": "Bodo Narzi",
+      "goods": "Agricultural",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 58,
+      "app_no": "964",
+      "name": "Bodo Napham – Fermented Fish",
+      "goods": "Food Stuff",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 59,
+      "app_no": "966",
+      "name": "Bodo Ondla",
+      "goods": "Food Stuff",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 60,
+      "app_no": "967",
+      "name": "Bodo Gwkha – Gwkhwi",
+      "goods": "Food Stuff",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 61,
+      "app_no": "55",
+      "name": "Muga Silk of Assam",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2006-07-20"
+    },
+    {
+      "sl_no": 62,
+      "app_no": "384",
+      "name": "Muga Silk of Assam (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2012-06-19"
+    },
+    {
+      "sl_no": 63,
+      "app_no": "594",
+      "name": "Gamosa of Assam",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2017-10-16"
+    },
+    {
+      "sl_no": 64,
+      "app_no": "939",
+      "name": "Majuli Mask of Assam",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-10"
+    },
+    {
+      "sl_no": 65,
+      "app_no": "940",
+      "name": "Assam Majuli Manuscript Painting",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-10"
+    },
+    {
+      "sl_no": 66,
+      "app_no": "958",
+      "name": "Bodo Aronai",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 67,
+      "app_no": "959",
+      "name": "Bodo Dokhona",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 68,
+      "app_no": "960",
+      "name": "Bodo Eri Silk",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 69,
+      "app_no": "961",
+      "name": "Bodo Jwmgra",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 70,
+      "app_no": "962",
+      "name": "Bodo Gamsa",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 71,
+      "app_no": "965",
+      "name": "Bodo Thorkha",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 72,
+      "app_no": "972",
+      "name": "Bodo Kham",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 73,
+      "app_no": "973",
+      "name": "Bodo Serja",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 74,
+      "app_no": "974",
+      "name": "Bodo Sifung",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 75,
+      "app_no": "977",
+      "name": "Bodo Gongona",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 76,
+      "app_no": "978",
+      "name": "Bodo Jotha",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 77,
+      "app_no": "979",
+      "name": "Assam Jaapi",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-09-02"
+    },
+    {
+      "sl_no": 78,
+      "app_no": "980",
+      "name": "Assam Asharikandi Terracotta Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-09-02"
+    },
+    {
+      "sl_no": 79,
+      "app_no": "1002",
+      "name": "Assam Bihu Dhol",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-10-26"
+    },
+    {
+      "sl_no": 80,
+      "app_no": "1003",
+      "name": "Assam Pani Meteka Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-10-26"
+    },
+    {
+      "sl_no": 81,
+      "app_no": "1013",
+      "name": "Sarthebari Metal Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-11-09"
+    },
+    {
+      "sl_no": 82,
+      "app_no": "858",
+      "name": "Axomiya Gohona (Assamese Jewellery)",
+      "goods": "Handicraft",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-03-28"
+    },
+    {
+      "sl_no": 83,
+      "app_no": "643",
+      "name": "Judima",
+      "goods": "Manufactured",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2019-01-16"
+    },
+    {
+      "sl_no": 84,
+      "app_no": "968",
+      "name": "Bodo Jou Gwran",
+      "goods": "Manufactured",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 85,
+      "app_no": "969",
+      "name": "Bodo Jou Gishi",
+      "goods": "Manufactured",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 86,
+      "app_no": "970",
+      "name": "Bodo Maibra Jou Bidwi",
+      "goods": "Manufactured",
+      "states": [
+        "Assam"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 87,
+      "app_no": "551",
+      "name": "Bhagalpuri Zardalu",
+      "goods": "Agricultural",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2016-06-20"
+    },
+    {
+      "sl_no": 88,
+      "app_no": "552",
+      "name": "Shahi Litchi of Bihar",
+      "goods": "Agricultural",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2016-06-20"
+    },
+    {
+      "sl_no": 89,
+      "app_no": "553",
+      "name": "Katarni Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2016-06-20"
+    },
+    {
+      "sl_no": 90,
+      "app_no": "554",
+      "name": "Magahi Paan",
+      "goods": "Agricultural",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2016-06-20"
+    },
+    {
+      "sl_no": 91,
+      "app_no": "696",
+      "name": "Mithila Makhana",
+      "goods": "Agricultural",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2020-08-14"
+    },
+    {
+      "sl_no": 92,
+      "app_no": "801",
+      "name": "Marcha Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2021-11-29"
+    },
+    {
+      "sl_no": 93,
+      "app_no": "584",
+      "name": "Silao Khaja",
+      "goods": "Food Stuff",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2017-08-16"
+    },
+    {
+      "sl_no": 94,
+      "app_no": "37",
+      "name": "Madhubani Painting",
+      "goods": "Handicraft",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2005-08-22"
+    },
+    {
+      "sl_no": 95,
+      "app_no": "73",
+      "name": "Applique (Khatwa) Work of Bihar",
+      "goods": "Handicraft",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2006-09-21"
+    },
+    {
+      "sl_no": 96,
+      "app_no": "74",
+      "name": "Sujini Embroidery Work of Bihar",
+      "goods": "Handicraft",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2006-09-21"
+    },
+    {
+      "sl_no": 97,
+      "app_no": "75",
+      "name": "Sikki Grass Products of Bihar",
+      "goods": "Handicraft",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2006-09-21"
+    },
+    {
+      "sl_no": 98,
+      "app_no": "180",
+      "name": "Bhagalpur Silk",
+      "goods": "Handicraft",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2009-07-15"
+    },
+    {
+      "sl_no": 99,
+      "app_no": "536",
+      "name": "Sikki Grass Products of Bihar",
+      "goods": "Handicraft",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2015-12-28"
+    },
+    {
+      "sl_no": 100,
+      "app_no": "537",
+      "name": "Applique (Khatwa) Work of Bihar",
+      "goods": "Handicraft",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2015-12-28"
+    },
+    {
+      "sl_no": 101,
+      "app_no": "538",
+      "name": "Sujini Embroidery Work of Bihar",
+      "goods": "Handicraft",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2015-12-28"
+    },
+    {
+      "sl_no": 102,
+      "app_no": "656",
+      "name": "Manjusha Art",
+      "goods": "Handicraft",
+      "states": [
+        "Bihar"
+      ],
+      "filing_date": "2019-08-07"
+    },
+    {
+      "sl_no": 103,
+      "app_no": "611",
+      "name": "Jeeraphool",
+      "goods": "Agricultural",
+      "states": [
+        "Chhattisgarh"
+      ],
+      "filing_date": "2018-02-15"
+    },
+    {
+      "sl_no": 104,
+      "app_no": "669",
+      "name": "Nagri Dubraj",
+      "goods": "Agricultural",
+      "states": [
+        "Chhattisgarh"
+      ],
+      "filing_date": "2019-10-11"
+    },
+    {
+      "sl_no": 105,
+      "app_no": "82",
+      "name": "Bastar Iron Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Chhattisgarh"
+      ],
+      "filing_date": "2007-03-12"
+    },
+    {
+      "sl_no": 106,
+      "app_no": "83",
+      "name": "Bastar Dhokra",
+      "goods": "Handicraft",
+      "states": [
+        "Chhattisgarh"
+      ],
+      "filing_date": "2007-03-12"
+    },
+    {
+      "sl_no": 107,
+      "app_no": "84",
+      "name": "Bastar Wooden Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Chhattisgarh"
+      ],
+      "filing_date": "2007-03-12"
+    },
+    {
+      "sl_no": 108,
+      "app_no": "172",
+      "name": "Champa Silk Saree And Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Chhattisgarh"
+      ],
+      "filing_date": "2009-05-25"
+    },
+    {
+      "sl_no": 109,
+      "app_no": "387",
+      "name": "Bastar Dhokra (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Chhattisgarh"
+      ],
+      "filing_date": "2012-11-05"
+    },
+    {
+      "sl_no": 110,
+      "app_no": "618",
+      "name": "Khola Chilli",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2018-08-06"
+    },
+    {
+      "sl_no": 111,
+      "app_no": "642",
+      "name": "Harmal Chilli",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2019-01-14"
+    },
+    {
+      "sl_no": 112,
+      "app_no": "680",
+      "name": "Myndoli Banana",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2019-12-13"
+    },
+    {
+      "sl_no": 113,
+      "app_no": "714",
+      "name": "Goa Cashew (Kaju Or Caju)",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2020-10-26"
+    },
+    {
+      "sl_no": 114,
+      "app_no": "763",
+      "name": "Agsechi Vayingim (Agassaim Brinjal)",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2021-06-28"
+    },
+    {
+      "sl_no": 115,
+      "app_no": "790",
+      "name": "Sat Shiro Bheno (Sat Shirancho Bhendo)",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2021-11-08"
+    },
+    {
+      "sl_no": 116,
+      "app_no": "728",
+      "name": "Goa Mankurad Mango",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2020-12-14"
+    },
+    {
+      "sl_no": 117,
+      "app_no": "878",
+      "name": "Taleigao Vayingim (Taleigao Brinjal)",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2022-04-22"
+    },
+    {
+      "sl_no": 118,
+      "app_no": "879",
+      "name": "Goa Hilario Mango",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2022-04-22"
+    },
+    {
+      "sl_no": 119,
+      "app_no": "916",
+      "name": "Goa Korgut Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2022-06-21"
+    },
+    {
+      "sl_no": 120,
+      "app_no": "1079",
+      "name": "Goa Kaju Apple",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2023-04-27"
+    },
+    {
+      "sl_no": 121,
+      "app_no": "1080",
+      "name": "Goa Mussarad Mango",
+      "goods": "Agricultural",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2023-04-27"
+    },
+    {
+      "sl_no": 122,
+      "app_no": "655",
+      "name": "Goan Khaje",
+      "goods": "Food Stuff",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2019-07-24"
+    },
+    {
+      "sl_no": 123,
+      "app_no": "746",
+      "name": "Goan Bebinca",
+      "goods": "Food Stuff",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2021-04-05"
+    },
+    {
+      "sl_no": 124,
+      "app_no": "120",
+      "name": "Feni",
+      "goods": "Manufactured",
+      "states": [
+        "Goa"
+      ],
+      "filing_date": "2007-12-19"
+    },
+    {
+      "sl_no": 125,
+      "app_no": "185",
+      "name": "Gir Kesar Mango",
+      "goods": "Agricultural",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2009-08-17"
+    },
+    {
+      "sl_no": 126,
+      "app_no": "192",
+      "name": "Bhalia Wheat",
+      "goods": "Agricultural",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2009-12-17"
+    },
+    {
+      "sl_no": 127,
+      "app_no": "761",
+      "name": "Kachchhi Kharek",
+      "goods": "Agricultural",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2021-06-15"
+    },
+    {
+      "sl_no": 128,
+      "app_no": "776",
+      "name": "Amalsad Chikoo",
+      "goods": "Agricultural",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2021-09-16"
+    },
+    {
+      "sl_no": 129,
+      "app_no": "100",
+      "name": "Sankheda Furniture",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2007-07-05"
+    },
+    {
+      "sl_no": 130,
+      "app_no": "101",
+      "name": "Agates of Cambay",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2007-07-05"
+    },
+    {
+      "sl_no": 131,
+      "app_no": "103",
+      "name": "Kutch Embroidery",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2007-07-11"
+    },
+    {
+      "sl_no": 132,
+      "app_no": "127",
+      "name": "Tangaliya Shawl",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2008-06-09"
+    },
+    {
+      "sl_no": 133,
+      "app_no": "171",
+      "name": "Surat Zari Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2009-05-21"
+    },
+    {
+      "sl_no": 134,
+      "app_no": "174",
+      "name": "Kachchh Shawls",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2009-06-04"
+    },
+    {
+      "sl_no": 135,
+      "app_no": "221",
+      "name": "Jamnagari Bandhani",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2010-09-13"
+    },
+    {
+      "sl_no": 136,
+      "app_no": "232",
+      "name": "Patan Patola",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2011-03-09"
+    },
+    {
+      "sl_no": 137,
+      "app_no": "380",
+      "name": "RajKot Patola",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2012-03-16"
+    },
+    {
+      "sl_no": 138,
+      "app_no": "507",
+      "name": "Sankheda Furniture (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 139,
+      "app_no": "508",
+      "name": "Agates of Cambay (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 140,
+      "app_no": "509",
+      "name": "Kutch Embroidery (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 141,
+      "app_no": "585",
+      "name": "Pethapur Printing Blocks",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2017-08-28"
+    },
+    {
+      "sl_no": 142,
+      "app_no": "644",
+      "name": "Pithora",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2019-01-23"
+    },
+    {
+      "sl_no": 143,
+      "app_no": "694",
+      "name": "Mata ni Pachhedi",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2020-07-14"
+    },
+    {
+      "sl_no": 144,
+      "app_no": "718",
+      "name": "Kutch Rogan Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2020-11-09"
+    },
+    {
+      "sl_no": 145,
+      "app_no": "756",
+      "name": "Kutch Bandhani",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2021-04-26"
+    },
+    {
+      "sl_no": 146,
+      "app_no": "838",
+      "name": "Gharchola Craft of Gujarat",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2022-02-22"
+    },
+    {
+      "sl_no": 147,
+      "app_no": "997",
+      "name": "Gujarat Suf Embroidery",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2022-10-26"
+    },
+    {
+      "sl_no": 148,
+      "app_no": "1063",
+      "name": "Ahmedabad Sodagari Block Print",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2023-03-21"
+    },
+    {
+      "sl_no": 149,
+      "app_no": "1064",
+      "name": "Surat Sadeli Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2023-03-21"
+    },
+    {
+      "sl_no": 150,
+      "app_no": "1090",
+      "name": "Bharuch Sujani Weaving",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2023-05-22"
+    },
+    {
+      "sl_no": 151,
+      "app_no": "1050",
+      "name": "Kutch Ajrakh",
+      "goods": "Handicraft",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2023-01-31"
+    },
+    {
+      "sl_no": 152,
+      "app_no": "1114",
+      "name": "Ambaji White Marble",
+      "goods": "Natural Goods",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2023-07-27"
+    },
+    {
+      "sl_no": 153,
+      "app_no": "1388",
+      "name": "Surat Cut Diamond",
+      "goods": "Manufactured",
+      "states": [
+        "Gujarat"
+      ],
+      "filing_date": "2024-12-03"
+    },
+    {
+      "sl_no": 154,
+      "app_no": "25",
+      "name": "Kangra Tea",
+      "goods": "Agricultural",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "filing_date": "2005-02-11"
+    },
+    {
+      "sl_no": 155,
+      "app_no": "432",
+      "name": "Himachali Kala Zeera",
+      "goods": "Agricultural",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "filing_date": "2013-07-17"
+    },
+    {
+      "sl_no": 156,
+      "app_no": "19",
+      "name": "Kullu Shawl",
+      "goods": "Handicraft",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "filing_date": "2004-12-10"
+    },
+    {
+      "sl_no": 157,
+      "app_no": "79",
+      "name": "Chamba Rumal",
+      "goods": "Handicraft",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "filing_date": "2007-01-22"
+    },
+    {
+      "sl_no": 158,
+      "app_no": "149",
+      "name": "Kinnauri Shawl",
+      "goods": "Handicraft",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "filing_date": "2008-12-04"
+    },
+    {
+      "sl_no": 159,
+      "app_no": "381 & 413",
+      "name": "Kangra Paintings",
+      "goods": "Handicraft",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "filing_date": "2012-02-04"
+    },
+    {
+      "sl_no": 160,
+      "app_no": "383",
+      "name": "Kullu Shawl (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "filing_date": "2012-05-23"
+    },
+    {
+      "sl_no": 161,
+      "app_no": "614",
+      "name": "Chamba Chappal",
+      "goods": "Handicraft",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "filing_date": "2018-05-25"
+    },
+    {
+      "sl_no": 162,
+      "app_no": "647",
+      "name": "Lahauli Knitted Socks & Gloves",
+      "goods": "Handicraft",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "filing_date": "2019-05-14"
+    },
+    {
+      "sl_no": 163,
+      "app_no": "468",
+      "name": "Himachali Chulli Oil",
+      "goods": "Manufactured",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "filing_date": "2014-02-24"
+    },
+    {
+      "sl_no": 164,
+      "app_no": "169",
+      "name": "Kolhapuri Chappal",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "filing_date": "2009-05-04"
+    },
+    {
+      "sl_no": 165,
+      "app_no": "72",
+      "name": "Alleppey Green Cardamom",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala",
+        "Tamil Nadu"
+      ],
+      "filing_date": "2006-09-14"
+    },
+    {
+      "sl_no": 166,
+      "app_no": "49 & 56",
+      "name": "Malabar Pepper",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "filing_date": "2006-02-13"
+    },
+    {
+      "sl_no": 167,
+      "app_no": "385",
+      "name": "Nagpur Orange",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra",
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2012-08-03"
+    },
+    {
+      "sl_no": 168,
+      "app_no": "239",
+      "name": "Warli Painting",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra",
+        "Gujarat",
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "filing_date": "2011-07-06"
+    },
+    {
+      "sl_no": 169,
+      "app_no": "145",
+      "name": "Basmati",
+      "goods": "Agricultural",
+      "states": [
+        "Punjab",
+        "Haryana",
+        "Himachal Pradesh",
+        "Delhi",
+        "Uttarakhand",
+        "Uttar Pradesh",
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2008-11-26"
+    },
+    {
+      "sl_no": 170,
+      "app_no": "27",
+      "name": "Phulkari",
+      "goods": "Handicraft",
+      "states": [
+        "Punjab",
+        "Haryana",
+        "Rajasthan"
+      ],
+      "filing_date": "2005-03-14"
+    },
+    {
+      "sl_no": 171,
+      "app_no": "819",
+      "name": "Bundelkhand Kathiya Gehu (Wheat)",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh",
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2022-01-24"
+    },
+    {
+      "sl_no": 172,
+      "app_no": "607",
+      "name": "Araku Valley Arabica Coffee",
+      "goods": "Agricultural",
+      "states": [
+        "Andhra Pradesh",
+        "Odisha"
+      ],
+      "filing_date": "2018-01-01"
+    },
+    {
+      "sl_no": 173,
+      "app_no": "85",
+      "name": "Mansooned Malabar Arabica Coffee",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka",
+        "Kerala"
+      ],
+      "filing_date": "2007-04-05"
+    },
+    {
+      "sl_no": 174,
+      "app_no": "114",
+      "name": "Mansooned Malabar Robusta Coffee",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka",
+        "Kerala"
+      ],
+      "filing_date": "2007-10-12"
+    },
+    {
+      "sl_no": 175,
+      "app_no": "636",
+      "name": "Dalle Khursani",
+      "goods": "Agricultural",
+      "states": [
+        "Sikkim",
+        "West Bengal"
+      ],
+      "filing_date": "2018-12-10"
+    },
+    {
+      "sl_no": 176,
+      "app_no": "241",
+      "name": "Banaganapalle Mangoes",
+      "goods": "Agricultural",
+      "states": [
+        "Telangana",
+        "Andhra Pradesh"
+      ],
+      "filing_date": "2011-09-07"
+    },
+    {
+      "sl_no": 177,
+      "app_no": "935",
+      "name": "Arunachal Pradesh Singpho Phalap (Singpho Tea)",
+      "goods": "Agricultural",
+      "states": [
+        "Arunachal Pradesh",
+        "Assam"
+      ],
+      "filing_date": "2022-08-02"
+    },
+    {
+      "sl_no": 178,
+      "app_no": "1001",
+      "name": "Assam Mishing Handloom Products",
+      "goods": "Handicraft",
+      "states": [
+        "Assam",
+        "Arunachal Pradesh"
+      ],
+      "filing_date": "2022-10-26"
+    },
+    {
+      "sl_no": 179,
+      "app_no": "602",
+      "name": "Chak - Hao",
+      "goods": "Agricultural",
+      "states": [
+        "Manipur",
+        "Nagaland"
+      ],
+      "filing_date": "2017-12-26"
+    },
+    {
+      "sl_no": 180,
+      "app_no": "401",
+      "name": "Mahoba Desawari Pan",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh",
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2013-02-05"
+    },
+    {
+      "sl_no": 181,
+      "app_no": "635",
+      "name": "Kashmir Saffron",
+      "goods": "Agricultural",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2018-12-03"
+    },
+    {
+      "sl_no": 182,
+      "app_no": "758",
+      "name": "Mushqbudji Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2021-06-14"
+    },
+    {
+      "sl_no": 183,
+      "app_no": "768",
+      "name": "Bhaderwah Rajmash",
+      "goods": "Agricultural",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2021-07-05"
+    },
+    {
+      "sl_no": 184,
+      "app_no": "774",
+      "name": "Ramban Anardana",
+      "goods": "Agricultural",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2021-08-03"
+    },
+    {
+      "sl_no": 185,
+      "app_no": "772",
+      "name": "Ramban Sulai Honey",
+      "goods": "Food Stuff",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2021-07-27"
+    },
+    {
+      "sl_no": 186,
+      "app_no": "807",
+      "name": "Udhampur Kaladi",
+      "goods": "Food Stuff",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2021-12-22"
+    },
+    {
+      "sl_no": 187,
+      "app_no": "46",
+      "name": "Kashmir Pashmina",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2005-12-09"
+    },
+    {
+      "sl_no": 188,
+      "app_no": "48",
+      "name": "Kashmir Sozani Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2006-01-19"
+    },
+    {
+      "sl_no": 189,
+      "app_no": "51",
+      "name": "Kani Shawl",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2006-02-13"
+    },
+    {
+      "sl_no": 190,
+      "app_no": "181",
+      "name": "Kashmir Paper Machie",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2009-07-17"
+    },
+    {
+      "sl_no": 191,
+      "app_no": "182",
+      "name": "Kashmir Walnut Wood Carving",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2009-07-17"
+    },
+    {
+      "sl_no": 192,
+      "app_no": "204",
+      "name": "Khatamband",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2010-03-24"
+    },
+    {
+      "sl_no": 193,
+      "app_no": "527",
+      "name": "Kashmiri Hand Knotted Carpet",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2015-06-01"
+    },
+    {
+      "sl_no": 194,
+      "app_no": "755",
+      "name": "Basohli Painting",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2021-04-26"
+    },
+    {
+      "sl_no": 195,
+      "app_no": "765",
+      "name": "Rajouri Chikri Wood Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2021-06-29"
+    },
+    {
+      "sl_no": 196,
+      "app_no": "775",
+      "name": "Basohli Pashmina Woolen Products",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2021-08-09"
+    },
+    {
+      "sl_no": 197,
+      "app_no": "868",
+      "name": "Kashmir Namda",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2022-04-13"
+    },
+    {
+      "sl_no": 198,
+      "app_no": "869",
+      "name": "Kashmir Wagguv",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2022-04-13"
+    },
+    {
+      "sl_no": 199,
+      "app_no": "870",
+      "name": "Shikara",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2022-04-13"
+    },
+    {
+      "sl_no": 200,
+      "app_no": "902",
+      "name": "Gabba",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2022-06-01"
+    },
+    {
+      "sl_no": 201,
+      "app_no": "903",
+      "name": "Kashmir Willow Bat",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2022-06-01"
+    },
+    {
+      "sl_no": 202,
+      "app_no": "1046",
+      "name": "Kashmir Chain Stitch",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2023-01-19"
+    },
+    {
+      "sl_no": 203,
+      "app_no": "1047",
+      "name": "Kashmir Crewel",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2023-01-19"
+    },
+    {
+      "sl_no": 204,
+      "app_no": "1048",
+      "name": "Kashmir Tweed",
+      "goods": "Handicraft",
+      "states": [
+        "Jammu and Kashmir"
+      ],
+      "filing_date": "2023-01-31"
+    },
+    {
+      "sl_no": 205,
+      "app_no": "658",
+      "name": "Sohrai – Khovar Painting",
+      "goods": "Handicraft",
+      "states": [
+        "Jharkhand"
+      ],
+      "filing_date": "2019-08-23"
+    },
+    {
+      "sl_no": 206,
+      "app_no": "33",
+      "name": "Coorg Orange",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2005-03-31"
+    },
+    {
+      "sl_no": 207,
+      "app_no": "34",
+      "name": "Mysore Betel Leaf",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2005-03-31"
+    },
+    {
+      "sl_no": 208,
+      "app_no": "35",
+      "name": "Nanjanagud Banana",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2005-03-31"
+    },
+    {
+      "sl_no": 209,
+      "app_no": "69",
+      "name": "Mysore Malligae",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2006-07-24"
+    },
+    {
+      "sl_no": 210,
+      "app_no": "70",
+      "name": "Udupi Malligae",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2006-07-24"
+    },
+    {
+      "sl_no": 211,
+      "app_no": "71",
+      "name": "Hadagali Malligae",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2006-07-24"
+    },
+    {
+      "sl_no": 212,
+      "app_no": "78",
+      "name": "Coorg Green Cardamom",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2006-12-27"
+    },
+    {
+      "sl_no": 213,
+      "app_no": "129",
+      "name": "Byadagi Chilli",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2008-08-01"
+    },
+    {
+      "sl_no": 214,
+      "app_no": "131",
+      "name": "Devanahalli Pomello",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2008-09-04"
+    },
+    {
+      "sl_no": 215,
+      "app_no": "132",
+      "name": "Appemidi Mango",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2008-09-04"
+    },
+    {
+      "sl_no": 216,
+      "app_no": "133",
+      "name": "Kamalapur Red Banana",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2008-09-04"
+    },
+    {
+      "sl_no": 217,
+      "app_no": "199",
+      "name": "Udupi Mattu Gulla Brinjal",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2010-03-03"
+    },
+    {
+      "sl_no": 218,
+      "app_no": "211",
+      "name": "Bangalore Blue Grapes",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2010-07-29"
+    },
+    {
+      "sl_no": 219,
+      "app_no": "212",
+      "name": "Bangalore Rose Onion",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2010-07-30"
+    },
+    {
+      "sl_no": 220,
+      "app_no": "464",
+      "name": "Sirsi Supari",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2013-12-10"
+    },
+    {
+      "sl_no": 221,
+      "app_no": "593",
+      "name": "Gulbarga Tur Dal",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2017-09-26"
+    },
+    {
+      "sl_no": 222,
+      "app_no": "604",
+      "name": "Coorg Arabica Coffee",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2018-01-01"
+    },
+    {
+      "sl_no": 223,
+      "app_no": "606",
+      "name": "Chikmagalur Arabica Coffee",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2018-01-01"
+    },
+    {
+      "sl_no": 224,
+      "app_no": "608",
+      "name": "Bababudangiris Arabica Coffee",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2018-01-01"
+    },
+    {
+      "sl_no": 225,
+      "app_no": "745",
+      "name": "Indi Limbe",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2021-03-26"
+    },
+    {
+      "sl_no": 226,
+      "app_no": "843",
+      "name": "Kari Ishad Mango",
+      "goods": "Agricultural",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2022-03-02"
+    },
+    {
+      "sl_no": 227,
+      "app_no": "80",
+      "name": "Dharwad Pedha",
+      "goods": "Food Stuff",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2007-01-24"
+    },
+    {
+      "sl_no": 228,
+      "app_no": "11",
+      "name": "Mysore Silk",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2004-07-22"
+    },
+    {
+      "sl_no": 229,
+      "app_no": "20",
+      "name": "Bidriware",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2005-01-24"
+    },
+    {
+      "sl_no": 230,
+      "app_no": "23",
+      "name": "Channapatna Toys And Dolls",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2005-02-07"
+    },
+    {
+      "sl_no": 231,
+      "app_no": "24",
+      "name": "Mysore Rosewood Inlay",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2005-02-07"
+    },
+    {
+      "sl_no": 232,
+      "app_no": "31",
+      "name": "Kasuti Embroidery",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2005-03-31"
+    },
+    {
+      "sl_no": 233,
+      "app_no": "32",
+      "name": "Mysore Traditional Paintings",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2005-03-31"
+    },
+    {
+      "sl_no": 234,
+      "app_no": "60",
+      "name": "Ganjifa Cards of Mysore",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2006-07-26"
+    },
+    {
+      "sl_no": 235,
+      "app_no": "61",
+      "name": "Navalgund Durries",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2006-07-26"
+    },
+    {
+      "sl_no": 236,
+      "app_no": "62",
+      "name": "Karnataka Bronzeware",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2006-07-26"
+    },
+    {
+      "sl_no": 237,
+      "app_no": "76",
+      "name": "Ilkal Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2006-10-16"
+    },
+    {
+      "sl_no": 238,
+      "app_no": "77",
+      "name": "Molakalmuru Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2006-10-16"
+    },
+    {
+      "sl_no": 239,
+      "app_no": "134",
+      "name": "Sandur Lambani Embroidery",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2008-09-09"
+    },
+    {
+      "sl_no": 240,
+      "app_no": "210",
+      "name": "Guledgudd Khana",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2010-07-29"
+    },
+    {
+      "sl_no": 241,
+      "app_no": "213",
+      "name": "Kinhal Toys",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2010-08-02"
+    },
+    {
+      "sl_no": 242,
+      "app_no": "224",
+      "name": "Udupi Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2010-11-03"
+    },
+    {
+      "sl_no": 243,
+      "app_no": "510",
+      "name": "Karnataka Bronzeware (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 244,
+      "app_no": "511",
+      "name": "Ganjifa cards of Mysore (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 245,
+      "app_no": "512",
+      "name": "Navalgund Durries (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 246,
+      "app_no": "532",
+      "name": "Mysore Silk (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2015-08-26"
+    },
+    {
+      "sl_no": 247,
+      "app_no": "986",
+      "name": "Patteda Anchu Saree & Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2022-09-09"
+    },
+    {
+      "sl_no": 248,
+      "app_no": "13 & 18",
+      "name": "Mysore Agarbathi",
+      "goods": "Manufactured",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2004-08-11"
+    },
+    {
+      "sl_no": 249,
+      "app_no": "29",
+      "name": "Mysore Sandalwood Oil",
+      "goods": "Manufactured",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2005-03-18"
+    },
+    {
+      "sl_no": 250,
+      "app_no": "30",
+      "name": "Mysore Sandal Soap",
+      "goods": "Manufactured",
+      "states": [
+        "Karnataka"
+      ],
+      "filing_date": "2005-03-18"
+    },
+    {
+      "sl_no": 251,
+      "app_no": "17",
+      "name": "Navara Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2004-11-25"
+    },
+    {
+      "sl_no": 252,
+      "app_no": "36",
+      "name": "Palakkadan Matta Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2005-04-18"
+    },
+    {
+      "sl_no": 253,
+      "app_no": "81",
+      "name": "Pokkali Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2007-01-29"
+    },
+    {
+      "sl_no": 254,
+      "app_no": "130 & 141",
+      "name": "Vazhakulam Pineapple",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2008-08-27"
+    },
+    {
+      "sl_no": 255,
+      "app_no": "186",
+      "name": "Wayanad Jeerakasala Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2009-09-23"
+    },
+    {
+      "sl_no": 256,
+      "app_no": "187",
+      "name": "Wayanad Gandhakasala Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2009-09-23"
+    },
+    {
+      "sl_no": 257,
+      "app_no": "242",
+      "name": "Kaipad Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2011-09-08"
+    },
+    {
+      "sl_no": 258,
+      "app_no": "479",
+      "name": "Chengalikodan Nendran Banana",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2014-03-28"
+    },
+    {
+      "sl_no": 259,
+      "app_no": "543",
+      "name": "Nilambur Teak",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2016-01-18"
+    },
+    {
+      "sl_no": 260,
+      "app_no": "605",
+      "name": "Wayanaad Robusta Coffee",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2018-01-01"
+    },
+    {
+      "sl_no": 261,
+      "app_no": "641",
+      "name": "Tirur Betel Leaf (Tirur Vettila)",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2018-12-20"
+    },
+    {
+      "sl_no": 262,
+      "app_no": "686",
+      "name": "Attappady Aattukombu Avara",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2020-03-16"
+    },
+    {
+      "sl_no": 263,
+      "app_no": "687",
+      "name": "Attappady Thuvara",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2020-03-16"
+    },
+    {
+      "sl_no": 264,
+      "app_no": "736",
+      "name": "Onattukara Ellu",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2021-01-12"
+    },
+    {
+      "sl_no": 265,
+      "app_no": "749",
+      "name": "Kanthalloor Vattavada Veluthulli",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2021-04-12"
+    },
+    {
+      "sl_no": 266,
+      "app_no": "752",
+      "name": "Kodungallur Pottuvellari",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2021-04-19"
+    },
+    {
+      "sl_no": 267,
+      "app_no": "660",
+      "name": "Kuttiattoor Mango (Kuttiattoor Manga)",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2019-09-04"
+    },
+    {
+      "sl_no": 268,
+      "app_no": "662",
+      "name": "Edayur Chilli",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2019-10-03"
+    },
+    {
+      "sl_no": 269,
+      "app_no": "1038",
+      "name": "Thalanadan Grambu (Clove)",
+      "goods": "Agricultural",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2022-12-28"
+    },
+    {
+      "sl_no": 270,
+      "app_no": "163",
+      "name": "Central Travancore Jaggery",
+      "goods": "Food Stuff",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2009-03-02"
+    },
+    {
+      "sl_no": 271,
+      "app_no": "613",
+      "name": "Marayoor Jaggery (Marayoor Sharkara)",
+      "goods": "Food Stuff",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2018-03-16"
+    },
+    {
+      "sl_no": 272,
+      "app_no": "3",
+      "name": "Aranmula Kannadi (Aranmula Metal Mirror)",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2003-12-08"
+    },
+    {
+      "sl_no": 273,
+      "app_no": "6",
+      "name": "Payyannur Pavithra Ring",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2004-02-23"
+    },
+    {
+      "sl_no": 274,
+      "app_no": "54",
+      "name": "Alleppey Coir",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2006-07-03"
+    },
+    {
+      "sl_no": 275,
+      "app_no": "57",
+      "name": "Brass Broidered Coconut Shell Crafts of Kerala",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2006-07-26"
+    },
+    {
+      "sl_no": 276,
+      "app_no": "58",
+      "name": "Screw Pine Craft of Kerala",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2006-07-26"
+    },
+    {
+      "sl_no": 277,
+      "app_no": "59",
+      "name": "Maddalam of Palakkad",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2006-07-26"
+    },
+    {
+      "sl_no": 278,
+      "app_no": "144",
+      "name": "Cannanore Home Furnishings",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2008-11-14"
+    },
+    {
+      "sl_no": 279,
+      "app_no": "152",
+      "name": "Balaramapuram Sarees And Fine Cotton Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2009-01-19"
+    },
+    {
+      "sl_no": 280,
+      "app_no": "170",
+      "name": "Kasaragod Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2009-05-11"
+    },
+    {
+      "sl_no": 281,
+      "app_no": "179",
+      "name": "Kuthampully Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2009-07-13"
+    },
+    {
+      "sl_no": 282,
+      "app_no": "225",
+      "name": "Chendamangalam Dhoties & Set Mundu",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2010-11-18"
+    },
+    {
+      "sl_no": 283,
+      "app_no": "402",
+      "name": "Kuthampully Dhoties & Set Mundu",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2013-02-11"
+    },
+    {
+      "sl_no": 284,
+      "app_no": "516",
+      "name": "Maddalam of Palakkad (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 285,
+      "app_no": "517",
+      "name": "Brass Broidered Coconut Shell Crafts of Kerala (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 286,
+      "app_no": "518",
+      "name": "Screw Pine Craft of Kerala (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 287,
+      "app_no": "927",
+      "name": "Kannadippaya (Bamboo Mat)",
+      "goods": "Handicraft",
+      "states": [
+        "Kerala"
+      ],
+      "filing_date": "2022-07-19"
+    },
+    {
+      "sl_no": 288,
+      "app_no": "727",
+      "name": "Ladakh Seabuckthorn",
+      "goods": "Agricultural",
+      "states": [
+        "Ladakh"
+      ],
+      "filing_date": "2020-12-10"
+    },
+    {
+      "sl_no": 289,
+      "app_no": "729",
+      "name": "Ladakh Raktsey Karpo Apricot",
+      "goods": "Agricultural",
+      "states": [
+        "Ladakh"
+      ],
+      "filing_date": "2020-12-28"
+    },
+    {
+      "sl_no": 290,
+      "app_no": "726",
+      "name": "Pashmina Wool of Ladakh",
+      "goods": "Handicraft",
+      "states": [
+        "Ladakh"
+      ],
+      "filing_date": "2020-12-08"
+    },
+    {
+      "sl_no": 291,
+      "app_no": "771",
+      "name": "Ladakh Shingskos (Wood Carving)",
+      "goods": "Handicraft",
+      "states": [
+        "Ladakh"
+      ],
+      "filing_date": "2021-07-23"
+    },
+    {
+      "sl_no": 292,
+      "app_no": "663",
+      "name": "Balaghat Chinnor",
+      "goods": "Agricultural",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2019-10-03"
+    },
+    {
+      "sl_no": 293,
+      "app_no": "699",
+      "name": "Sharbati Gehu",
+      "goods": "Agricultural",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2020-09-08"
+    },
+    {
+      "sl_no": 294,
+      "app_no": "707",
+      "name": "Rewa Sunderja Mango",
+      "goods": "Agricultural",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2020-09-28"
+    },
+    {
+      "sl_no": 295,
+      "app_no": "813",
+      "name": "Ratlam Riyawan Lahsun (Garlic)",
+      "goods": "Agricultural",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2022-01-11"
+    },
+    {
+      "sl_no": 296,
+      "app_no": "434",
+      "name": "Ratlami Sev",
+      "goods": "Food Stuff",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2013-08-16"
+    },
+    {
+      "sl_no": 297,
+      "app_no": "681",
+      "name": "Morena Gajak",
+      "goods": "Food Stuff",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2019-12-30"
+    },
+    {
+      "sl_no": 298,
+      "app_no": "378",
+      "name": "Jhabua Kadaknath Black Chicken Meat",
+      "goods": "Food Stuff",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2012-02-08"
+    },
+    {
+      "sl_no": 299,
+      "app_no": "7",
+      "name": "Chanderi Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2004-04-02"
+    },
+    {
+      "sl_no": 300,
+      "app_no": "97",
+      "name": "Leather Toys of Indore",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2007-06-13"
+    },
+    {
+      "sl_no": 301,
+      "app_no": "98",
+      "name": "Bagh Prints of Madhya Pradesh",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2007-06-13"
+    },
+    {
+      "sl_no": 302,
+      "app_no": "102",
+      "name": "Bell Metal Ware of Datia and Tikamgarh",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2007-07-05"
+    },
+    {
+      "sl_no": 303,
+      "app_no": "197",
+      "name": "Maheshwar Sarees & Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2010-02-08"
+    },
+    {
+      "sl_no": 304,
+      "app_no": "388",
+      "name": "Bell Metal Ware of Datia And Tikamgarh (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2012-12-11"
+    },
+    {
+      "sl_no": 305,
+      "app_no": "399",
+      "name": "Leather Toys of Indore (LOGO)",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2013-01-29"
+    },
+    {
+      "sl_no": 306,
+      "app_no": "505",
+      "name": "Bagh Prints of Madhya Pradesh (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 307,
+      "app_no": "701",
+      "name": "Gond Painting of Madhya Pradesh",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2020-09-08"
+    },
+    {
+      "sl_no": 308,
+      "app_no": "697",
+      "name": "Wrought Iron Crafts of Dindori",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2020-08-27"
+    },
+    {
+      "sl_no": 309,
+      "app_no": "700",
+      "name": "Ujjain Batik Print",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2020-09-08"
+    },
+    {
+      "sl_no": 310,
+      "app_no": "708",
+      "name": "Gwalior Handmade Carpet",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2020-09-28"
+    },
+    {
+      "sl_no": 311,
+      "app_no": "709",
+      "name": "Waraseoni Handloom Saree & Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2020-09-28"
+    },
+    {
+      "sl_no": 312,
+      "app_no": "710",
+      "name": "Jabalpur Stone Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2020-09-28"
+    },
+    {
+      "sl_no": 313,
+      "app_no": "1427",
+      "name": "Chhatarpur Furniture",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2025-01-24"
+    },
+    {
+      "sl_no": 314,
+      "app_no": "1361",
+      "name": "Khajuraho Stone Craft Of Madhya Pradesh",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2024-09-10"
+    },
+    {
+      "sl_no": 315,
+      "app_no": "1362",
+      "name": "Betul Bharewa Metal Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2024-09-10"
+    },
+    {
+      "sl_no": 316,
+      "app_no": "1365",
+      "name": "Gwalior Papier Mache Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2024-09-25"
+    },
+    {
+      "sl_no": 317,
+      "app_no": "1367",
+      "name": "Gwalior Stone Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2024-09-25"
+    },
+    {
+      "sl_no": 318,
+      "app_no": "1097",
+      "name": "Panna Diamond",
+      "goods": "Manufactured",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "filing_date": "2023-06-07"
+    },
+    {
+      "sl_no": 319,
+      "app_no": "139, 379 & 497",
+      "name": "Alphonso",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2008-09-22"
+    },
+    {
+      "sl_no": 320,
+      "app_no": "154",
+      "name": "Mahabaleshwar Strawberry",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2009-02-09"
+    },
+    {
+      "sl_no": 321,
+      "app_no": "165",
+      "name": "Nashik Grapes",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2009-03-26"
+    },
+    {
+      "sl_no": 322,
+      "app_no": "470",
+      "name": "Ajara Ghansal Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-03-26"
+    },
+    {
+      "sl_no": 323,
+      "app_no": "471",
+      "name": "Waigaon Turmeric",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-03-26"
+    },
+    {
+      "sl_no": 324,
+      "app_no": "472",
+      "name": "Mangalwedha Jowar",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-03-26"
+    },
+    {
+      "sl_no": 325,
+      "app_no": "473",
+      "name": "Bhiwapur Chilli",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-03-26"
+    },
+    {
+      "sl_no": 326,
+      "app_no": "474",
+      "name": "Sindhudurg & Ratnagiri Kokum",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-03-26"
+    },
+    {
+      "sl_no": 327,
+      "app_no": "476",
+      "name": "Waghya Ghevada",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-03-26"
+    },
+    {
+      "sl_no": 328,
+      "app_no": "477",
+      "name": "Navapur Tur Dal",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-03-26"
+    },
+    {
+      "sl_no": 329,
+      "app_no": "478",
+      "name": "Ambemohar Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-03-26"
+    },
+    {
+      "sl_no": 330,
+      "app_no": "489",
+      "name": "Vengurla Cashew",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-07-22"
+    },
+    {
+      "sl_no": 331,
+      "app_no": "490",
+      "name": "Sangli Raisins",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-07-22"
+    },
+    {
+      "sl_no": 332,
+      "app_no": "491",
+      "name": "Lasalgaon Onion",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-07-22"
+    },
+    {
+      "sl_no": 333,
+      "app_no": "493",
+      "name": "Dahanu Gholvad Chikoo",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-08-11"
+    },
+    {
+      "sl_no": 334,
+      "app_no": "494",
+      "name": "Beed Custard Apple",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-08-26"
+    },
+    {
+      "sl_no": 335,
+      "app_no": "495",
+      "name": "Jalna Sweet Orange",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-08-26"
+    },
+    {
+      "sl_no": 336,
+      "app_no": "496",
+      "name": "Sangli Turmeric",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-08-26"
+    },
+    {
+      "sl_no": 337,
+      "app_no": "498",
+      "name": "Jalgaon Banana",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-08-26"
+    },
+    {
+      "sl_no": 338,
+      "app_no": "499",
+      "name": "Marathwada Kesar Mango",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-09-30"
+    },
+    {
+      "sl_no": 339,
+      "app_no": "500",
+      "name": "Purandar Fig",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-09-30"
+    },
+    {
+      "sl_no": 340,
+      "app_no": "501",
+      "name": "Jalgaon Bharit Brinjal",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-09-30"
+    },
+    {
+      "sl_no": 341,
+      "app_no": "502",
+      "name": "Solapur Pomegranate",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2014-09-30"
+    },
+    {
+      "sl_no": 342,
+      "app_no": "685",
+      "name": "Alibag White Onion",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2020-01-16"
+    },
+    {
+      "sl_no": 343,
+      "app_no": "688",
+      "name": "Bhandara Chinoor Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2020-05-01"
+    },
+    {
+      "sl_no": 344,
+      "app_no": "785",
+      "name": "Vasmat Haldi (Turmeric)",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2021-10-20"
+    },
+    {
+      "sl_no": 345,
+      "app_no": "786",
+      "name": "Nandurbar Amchur",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2021-10-20"
+    },
+    {
+      "sl_no": 346,
+      "app_no": "787",
+      "name": "Nandurbar Mirchi",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2021-10-20"
+    },
+    {
+      "sl_no": 347,
+      "app_no": "825",
+      "name": "Panchincholi Tamarind",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-02-07"
+    },
+    {
+      "sl_no": 348,
+      "app_no": "826",
+      "name": "Borsuri Tur Dal",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-02-07"
+    },
+    {
+      "sl_no": 349,
+      "app_no": "827",
+      "name": "Kasti Coriander",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-02-07"
+    },
+    {
+      "sl_no": 350,
+      "app_no": "899",
+      "name": "Badlapur Jamun",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-05-24"
+    },
+    {
+      "sl_no": 351,
+      "app_no": "947",
+      "name": "Bahadoli Jamun",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 352,
+      "app_no": "953",
+      "name": "Dagdi Jowar of Jalna",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 353,
+      "app_no": "1012",
+      "name": "Akola Kagzi Lime",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-10-26"
+    },
+    {
+      "sl_no": 354,
+      "app_no": "1306",
+      "name": "Amravati Pippal",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2024-07-08"
+    },
+    {
+      "sl_no": 355,
+      "app_no": "1307",
+      "name": "Amravati Chana",
+      "goods": "Agricultural",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2024-07-08"
+    },
+    {
+      "sl_no": 356,
+      "app_no": "240",
+      "name": "Kolhapur Jaggery",
+      "goods": "Food Stuff",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2011-07-29"
+    },
+    {
+      "sl_no": 357,
+      "app_no": "950",
+      "name": "Kunthalgiri Khawa",
+      "goods": "Food Stuff",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 358,
+      "app_no": "8",
+      "name": "Solapur Chaddar",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2004-04-05"
+    },
+    {
+      "sl_no": 359,
+      "app_no": "9",
+      "name": "Solapur Terry Towel",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2004-05-20"
+    },
+    {
+      "sl_no": 360,
+      "app_no": "128",
+      "name": "Puneri Pagadi",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2008-06-10"
+    },
+    {
+      "sl_no": 361,
+      "app_no": "150 & 153",
+      "name": "Paithani Sarees And Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2009-01-05"
+    },
+    {
+      "sl_no": 362,
+      "app_no": "812",
+      "name": "Sawantwadi Ganjifa Cards",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-01-10"
+    },
+    {
+      "sl_no": 363,
+      "app_no": "390",
+      "name": "Karvath Kati Sarees And Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2013-01-07"
+    },
+    {
+      "sl_no": 364,
+      "app_no": "791",
+      "name": "Miraj Tanpura",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2021-11-08"
+    },
+    {
+      "sl_no": 365,
+      "app_no": "792",
+      "name": "Hupari Silver Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2021-11-08"
+    },
+    {
+      "sl_no": 366,
+      "app_no": "793",
+      "name": "Miraj Sitar",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2021-11-08"
+    },
+    {
+      "sl_no": 367,
+      "app_no": "806",
+      "name": "Sawantwadi Wooden Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2021-12-22"
+    },
+    {
+      "sl_no": 368,
+      "app_no": "949",
+      "name": "Pen Ganesh Idol",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 369,
+      "app_no": "952",
+      "name": "Kavdi Maal of Tuljapur",
+      "goods": "Handicraft",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2022-08-29"
+    },
+    {
+      "sl_no": 370,
+      "app_no": "123",
+      "name": "Nashik Valley Wine",
+      "goods": "Manufactured",
+      "states": [
+        "Maharashtra"
+      ],
+      "filing_date": "2008-04-22"
+    },
+    {
+      "sl_no": 371,
+      "app_no": "466",
+      "name": "Kachai Lemon",
+      "goods": "Agricultural",
+      "states": [
+        "Manipur"
+      ],
+      "filing_date": "2013-12-10"
+    },
+    {
+      "sl_no": 372,
+      "app_no": "590",
+      "name": "Tamenglong Orange",
+      "goods": "Agricultural",
+      "states": [
+        "Manipur"
+      ],
+      "filing_date": "2017-09-18"
+    },
+    {
+      "sl_no": 373,
+      "app_no": "592",
+      "name": "Sirarakhong Hathei",
+      "goods": "Agricultural",
+      "states": [
+        "Manipur"
+      ],
+      "filing_date": "2017-09-18"
+    },
+    {
+      "sl_no": 374,
+      "app_no": "371",
+      "name": "Shaphee Lanphee",
+      "goods": "Handicraft",
+      "states": [
+        "Manipur"
+      ],
+      "filing_date": "2011-12-19"
+    },
+    {
+      "sl_no": 375,
+      "app_no": "372",
+      "name": "Wangkhei Phee",
+      "goods": "Handicraft",
+      "states": [
+        "Manipur"
+      ],
+      "filing_date": "2011-12-19"
+    },
+    {
+      "sl_no": 376,
+      "app_no": "373",
+      "name": "Moirang Phee",
+      "goods": "Handicraft",
+      "states": [
+        "Manipur"
+      ],
+      "filing_date": "2011-12-19"
+    },
+    {
+      "sl_no": 377,
+      "app_no": "437",
+      "name": "Memong Narang",
+      "goods": "Agricultural",
+      "states": [
+        "Meghalaya"
+      ],
+      "filing_date": "2013-08-29"
+    },
+    {
+      "sl_no": 378,
+      "app_no": "465",
+      "name": "Khasi Mandarin",
+      "goods": "Agricultural",
+      "states": [
+        "Meghalaya"
+      ],
+      "filing_date": "2013-12-10"
+    },
+    {
+      "sl_no": 379,
+      "app_no": "741",
+      "name": "Lakadong Turmeric",
+      "goods": "Agricultural",
+      "states": [
+        "Meghalaya"
+      ],
+      "filing_date": "2021-02-15"
+    },
+    {
+      "sl_no": 380,
+      "app_no": "1094",
+      "name": "Meghalaya Garo Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Meghalaya"
+      ],
+      "filing_date": "2023-05-30"
+    },
+    {
+      "sl_no": 381,
+      "app_no": "1095",
+      "name": "Meghalaya Lyrnai Pottery",
+      "goods": "Handicraft",
+      "states": [
+        "Meghalaya"
+      ],
+      "filing_date": "2023-05-30"
+    },
+    {
+      "sl_no": 382,
+      "app_no": "1112",
+      "name": "Meghalaya Ryndia Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Meghalaya"
+      ],
+      "filing_date": "2023-07-26"
+    },
+    {
+      "sl_no": 383,
+      "app_no": "1113",
+      "name": "Meghalaya Khasi Handloom Products",
+      "goods": "Handicraft",
+      "states": [
+        "Meghalaya"
+      ],
+      "filing_date": "2023-07-26"
+    },
+    {
+      "sl_no": 384,
+      "app_no": "1096",
+      "name": "Meghalaya Chubitchi",
+      "goods": "Manufactured",
+      "states": [
+        "Meghalaya"
+      ],
+      "filing_date": "2023-06-01"
+    },
+    {
+      "sl_no": 385,
+      "app_no": "377",
+      "name": "Mizo Chilli",
+      "goods": "Agricultural",
+      "states": [
+        "Mizoram"
+      ],
+      "filing_date": "2012-01-27"
+    },
+    {
+      "sl_no": 386,
+      "app_no": "629 & 630",
+      "name": "Mizo Ginger",
+      "goods": "Agricultural",
+      "states": [
+        "Mizoram"
+      ],
+      "filing_date": "2018-11-28"
+    },
+    {
+      "sl_no": 387,
+      "app_no": "582",
+      "name": "Tawlhlohpuan",
+      "goods": "Handicraft",
+      "states": [
+        "Mizoram"
+      ],
+      "filing_date": "2017-06-20"
+    },
+    {
+      "sl_no": 388,
+      "app_no": "583",
+      "name": "Mizo Puanchei",
+      "goods": "Handicraft",
+      "states": [
+        "Mizoram"
+      ],
+      "filing_date": "2017-06-20"
+    },
+    {
+      "sl_no": 389,
+      "app_no": "586",
+      "name": "Pawndum",
+      "goods": "Handicraft",
+      "states": [
+        "Mizoram"
+      ],
+      "filing_date": "2017-08-30"
+    },
+    {
+      "sl_no": 390,
+      "app_no": "587",
+      "name": "Ngotekherh",
+      "goods": "Handicraft",
+      "states": [
+        "Mizoram"
+      ],
+      "filing_date": "2017-08-30"
+    },
+    {
+      "sl_no": 391,
+      "app_no": "588",
+      "name": "Hmaram",
+      "goods": "Handicraft",
+      "states": [
+        "Mizoram"
+      ],
+      "filing_date": "2017-08-30"
+    },
+    {
+      "sl_no": 392,
+      "app_no": "109",
+      "name": "Naga Mircha",
+      "goods": "Agricultural",
+      "states": [
+        "Nagaland"
+      ],
+      "filing_date": "2007-08-22"
+    },
+    {
+      "sl_no": 393,
+      "app_no": "374",
+      "name": "Naga Tree Tomato",
+      "goods": "Agricultural",
+      "states": [
+        "Nagaland"
+      ],
+      "filing_date": "2012-01-27"
+    },
+    {
+      "sl_no": 394,
+      "app_no": "640",
+      "name": "Naga Cucumber",
+      "goods": "Agricultural",
+      "states": [
+        "Nagaland"
+      ],
+      "filing_date": "2018-12-10"
+    },
+    {
+      "sl_no": 395,
+      "app_no": "542",
+      "name": "Chakhesang Shawl",
+      "goods": "Handicraft",
+      "states": [
+        "Nagaland"
+      ],
+      "filing_date": "2016-01-01"
+    },
+    {
+      "sl_no": 396,
+      "app_no": "229",
+      "name": "Ganjam Kewda Flower",
+      "goods": "Agricultural",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2010-12-24"
+    },
+    {
+      "sl_no": 397,
+      "app_no": "610",
+      "name": "Kandhamal Haladi",
+      "goods": "Agricultural",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2018-01-11"
+    },
+    {
+      "sl_no": 398,
+      "app_no": "739",
+      "name": "Nayagarh Kanteimundi Brinjal",
+      "goods": "Agricultural",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2021-02-08"
+    },
+    {
+      "sl_no": 399,
+      "app_no": "814",
+      "name": "Koraput Kalajeera Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2022-01-11"
+    },
+    {
+      "sl_no": 400,
+      "app_no": "612",
+      "name": "Odisha Rasagola",
+      "goods": "Food Stuff",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2018-02-23"
+    },
+    {
+      "sl_no": 401,
+      "app_no": "802",
+      "name": "Kendrapara Rasabali",
+      "goods": "Food Stuff",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2021-12-13"
+    },
+    {
+      "sl_no": 402,
+      "app_no": "690",
+      "name": "Odisha Khajuri Guda",
+      "goods": "Food Stuff",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2020-06-12"
+    },
+    {
+      "sl_no": 403,
+      "app_no": "724",
+      "name": "Dhenkanal Magji",
+      "goods": "Food Stuff",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2020-12-07"
+    },
+    {
+      "sl_no": 404,
+      "app_no": "725",
+      "name": "Similipal Kai Chutney of Odisha",
+      "goods": "Food Stuff",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2020-12-07"
+    },
+    {
+      "sl_no": 405,
+      "app_no": "10",
+      "name": "Kotpad Handloom Fabric",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2004-06-10"
+    },
+    {
+      "sl_no": 406,
+      "app_no": "22",
+      "name": "Orissa Ikat",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2005-02-01"
+    },
+    {
+      "sl_no": 407,
+      "app_no": "86 & 108",
+      "name": "Pipli Applique Work",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2007-04-09"
+    },
+    {
+      "sl_no": 408,
+      "app_no": "87 & 544",
+      "name": "Konark Stone Carving",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2007-04-09"
+    },
+    {
+      "sl_no": 409,
+      "app_no": "88",
+      "name": "Orissa Pattachitra",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2007-04-09"
+    },
+    {
+      "sl_no": 410,
+      "app_no": "136",
+      "name": "Khandua Saree And Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2008-09-12"
+    },
+    {
+      "sl_no": 411,
+      "app_no": "167",
+      "name": "Gopalpur Tussar Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2009-04-15"
+    },
+    {
+      "sl_no": 412,
+      "app_no": "207",
+      "name": "Dhalapathar Parda & Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2010-07-13"
+    },
+    {
+      "sl_no": 413,
+      "app_no": "208",
+      "name": "Sambalpuri Bandha Saree & Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2010-07-13"
+    },
+    {
+      "sl_no": 414,
+      "app_no": "217",
+      "name": "Bomkai Saree & Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2010-09-13"
+    },
+    {
+      "sl_no": 415,
+      "app_no": "219",
+      "name": "Habaspuri Saree & Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2010-09-13"
+    },
+    {
+      "sl_no": 416,
+      "app_no": "220",
+      "name": "Berhampur Patta (Phoda Kumbha) Saree & Joda",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2010-09-13"
+    },
+    {
+      "sl_no": 417,
+      "app_no": "386",
+      "name": "Orissa Pattachitra (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2012-10-05"
+    },
+    {
+      "sl_no": 418,
+      "app_no": "773",
+      "name": "Kapadaganda: Dungaria Kondh Embroidery Shawl",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2021-08-03"
+    },
+    {
+      "sl_no": 419,
+      "app_no": "871",
+      "name": "Painting of Lanjia Saura (IDITAL), Odisha",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2022-04-13"
+    },
+    {
+      "sl_no": 420,
+      "app_no": "767",
+      "name": "Cuttack Rupa Tarakasi (Silver Filigree)",
+      "goods": "Handicraft",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2021-07-01"
+    },
+    {
+      "sl_no": 421,
+      "app_no": "228",
+      "name": "Ganjam Kewda Rooh",
+      "goods": "Manufactured",
+      "states": [
+        "Odisha"
+      ],
+      "filing_date": "2010-12-24"
+    },
+    {
+      "sl_no": 422,
+      "app_no": "201",
+      "name": "Villianur Terracotta Works",
+      "goods": "Handicraft",
+      "states": [
+        "Puducherry"
+      ],
+      "filing_date": "2010-03-22"
+    },
+    {
+      "sl_no": 423,
+      "app_no": "202",
+      "name": "Tirukanur Papier Mache Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Puducherry"
+      ],
+      "filing_date": "2010-03-22"
+    },
+    {
+      "sl_no": 424,
+      "app_no": "628",
+      "name": "Sojat Mehndi",
+      "goods": "Agricultural",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2018-11-13"
+    },
+    {
+      "sl_no": 425,
+      "app_no": "1143",
+      "name": "Nagori Ashwagandha",
+      "goods": "Agricultural",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2023-09-12"
+    },
+    {
+      "sl_no": 426,
+      "app_no": "142",
+      "name": "Bikaneri Bhujia",
+      "goods": "Food Stuff",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2008-10-28"
+    },
+    {
+      "sl_no": 427,
+      "app_no": "12",
+      "name": "Kota Doria",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2004-07-22"
+    },
+    {
+      "sl_no": 428,
+      "app_no": "66",
+      "name": "Blue Pottery of Jaipur",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2006-08-14"
+    },
+    {
+      "sl_no": 429,
+      "app_no": "67",
+      "name": "Molela Clay Work",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2006-08-31"
+    },
+    {
+      "sl_no": 430,
+      "app_no": "68",
+      "name": "Kathputlis of Rajasthan",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2006-08-31"
+    },
+    {
+      "sl_no": 431,
+      "app_no": "147",
+      "name": "Sanganeri Hand Block Printing",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2008-12-02"
+    },
+    {
+      "sl_no": 432,
+      "app_no": "183",
+      "name": "Bagru Hand Block Print",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2009-08-10"
+    },
+    {
+      "sl_no": 433,
+      "app_no": "191",
+      "name": "Kota Doria (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2009-12-10"
+    },
+    {
+      "sl_no": 434,
+      "app_no": "244",
+      "name": "Thewa Art Work",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2011-10-17"
+    },
+    {
+      "sl_no": 435,
+      "app_no": "519",
+      "name": "Pokaran Pottery",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2015-01-19"
+    },
+    {
+      "sl_no": 436,
+      "app_no": "539",
+      "name": "Molela Clay Work of Rajasthan (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2015-12-28"
+    },
+    {
+      "sl_no": 437,
+      "app_no": "540",
+      "name": "Blue Pottery of Jaipur (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2015-12-28"
+    },
+    {
+      "sl_no": 438,
+      "app_no": "541",
+      "name": "Kathputlis of Rajasthan (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2015-12-28"
+    },
+    {
+      "sl_no": 439,
+      "app_no": "748",
+      "name": "Nathdwara Pichhwai Painting",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2021-04-12"
+    },
+    {
+      "sl_no": 440,
+      "app_no": "747",
+      "name": "Udaipur Koftgari Metal Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2021-04-08"
+    },
+    {
+      "sl_no": 441,
+      "app_no": "750",
+      "name": "Bikaner Kashidakari Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2021-04-13"
+    },
+    {
+      "sl_no": 442,
+      "app_no": "751",
+      "name": "Jodhpur Bandhej Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2021-04-19"
+    },
+    {
+      "sl_no": 443,
+      "app_no": "753",
+      "name": "Bikaner Usta Kala Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2021-04-20"
+    },
+    {
+      "sl_no": 444,
+      "app_no": "405",
+      "name": "Makrana Marble",
+      "goods": "Natural Goods",
+      "states": [
+        "Rajasthan"
+      ],
+      "filing_date": "2013-04-09"
+    },
+    {
+      "sl_no": 445,
+      "app_no": "376",
+      "name": "Sikkim Large Cardamom",
+      "goods": "Agricultural",
+      "states": [
+        "Sikkim"
+      ],
+      "filing_date": "2012-01-27"
+    },
+    {
+      "sl_no": 446,
+      "app_no": "896",
+      "name": "Sikkim Lepcha Tungbuk",
+      "goods": "Manufactured",
+      "states": [
+        "Sikkim"
+      ],
+      "filing_date": "2022-05-24"
+    },
+    {
+      "sl_no": 447,
+      "app_no": "900",
+      "name": "Sikkim Lepcha Pumtong Pulit (Flute)",
+      "goods": "Manufactured",
+      "states": [
+        "Sikkim"
+      ],
+      "filing_date": "2022-05-27"
+    },
+    {
+      "sl_no": 448,
+      "app_no": "110",
+      "name": "Eathomozhy Tall Coconut",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2007-09-07"
+    },
+    {
+      "sl_no": 449,
+      "app_no": "116 & 117",
+      "name": "Nilgiri (Orthodox) Logo",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2007-11-19"
+    },
+    {
+      "sl_no": 450,
+      "app_no": "124",
+      "name": "Virupakshi Hill Banana",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2008-05-12"
+    },
+    {
+      "sl_no": 451,
+      "app_no": "126",
+      "name": "Sirumalai Hill Banana",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2008-05-22"
+    },
+    {
+      "sl_no": 452,
+      "app_no": "231",
+      "name": "Erode Manjal (Erode Turmeric)",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2011-01-04"
+    },
+    {
+      "sl_no": 453,
+      "app_no": "238",
+      "name": "Madurai Malli",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2011-06-03"
+    },
+    {
+      "sl_no": 454,
+      "app_no": "616",
+      "name": "Kodaikanal Malai Poondu",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2018-06-01"
+    },
+    {
+      "sl_no": 455,
+      "app_no": "675",
+      "name": "Kanniyakumari Clove",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2019-10-30"
+    },
+    {
+      "sl_no": 456,
+      "app_no": "720",
+      "name": "Ramnathapuram Mundu Chilli",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2020-11-16"
+    },
+    {
+      "sl_no": 457,
+      "app_no": "788",
+      "name": "Vellore Spiny Brinjal",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2021-10-29"
+    },
+    {
+      "sl_no": 458,
+      "app_no": "719",
+      "name": "Authoor Vetrilai",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2020-11-11"
+    },
+    {
+      "sl_no": 459,
+      "app_no": "734",
+      "name": "Cumbum Panneer Thratchai",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2021-01-01"
+    },
+    {
+      "sl_no": 460,
+      "app_no": "789",
+      "name": "Sholavandan Vetrilai",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2021-10-29"
+    },
+    {
+      "sl_no": 461,
+      "app_no": "757",
+      "name": "Kanyakumari Matti Banana",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2021-04-29"
+    },
+    {
+      "sl_no": 462,
+      "app_no": "740",
+      "name": "Madurai Marikolunthu (Davana)",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2021-02-11"
+    },
+    {
+      "sl_no": 463,
+      "app_no": "817",
+      "name": "Kumbakonam Vetrilai (Kumbakonam Betel Leaf)",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2022-01-13"
+    },
+    {
+      "sl_no": 464,
+      "app_no": "836",
+      "name": "Panruti Palappazham (Panruti Jack Fruit)",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2022-02-18"
+    },
+    {
+      "sl_no": 465,
+      "app_no": "837",
+      "name": "Panruti Cashew",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2022-02-18"
+    },
+    {
+      "sl_no": 466,
+      "app_no": "881",
+      "name": "Puliyankudi Acid Lime",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2022-04-25"
+    },
+    {
+      "sl_no": 467,
+      "app_no": "883",
+      "name": "Virudhunagar Samba Vathal",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2022-04-25"
+    },
+    {
+      "sl_no": 468,
+      "app_no": "920",
+      "name": "Chettikulam Small Onion",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2022-07-04"
+    },
+    {
+      "sl_no": 469,
+      "app_no": "1051",
+      "name": "Ramanadu Chithiraikar Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2023-02-02"
+    },
+    {
+      "sl_no": 470,
+      "app_no": "882",
+      "name": "Thooyamalli Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2022-04-25"
+    },
+    {
+      "sl_no": 471,
+      "app_no": "403",
+      "name": "Srivilliputtur Palkova",
+      "goods": "Food Stuff",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2013-02-27"
+    },
+    {
+      "sl_no": 472,
+      "app_no": "486",
+      "name": "Kovilpatti Kadalai Mittai",
+      "goods": "Food Stuff",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2014-07-03"
+    },
+    {
+      "sl_no": 473,
+      "app_no": "550",
+      "name": "Palani Panchamirtham",
+      "goods": "Food Stuff",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2016-06-15"
+    },
+    {
+      "sl_no": 474,
+      "app_no": "488",
+      "name": "Manapparai Murukku",
+      "goods": "Food Stuff",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2014-07-07"
+    },
+    {
+      "sl_no": 475,
+      "app_no": "529",
+      "name": "Ooty Varkey",
+      "goods": "Food Stuff",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2015-08-03"
+    },
+    {
+      "sl_no": 476,
+      "app_no": "691",
+      "name": "Udangudi Panangkarupatti",
+      "goods": "Food Stuff",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2020-06-16"
+    },
+    {
+      "sl_no": 477,
+      "app_no": "711",
+      "name": "Salem Sago (Javvarisi)",
+      "goods": "Food Stuff",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2020-10-05"
+    },
+    {
+      "sl_no": 478,
+      "app_no": "800",
+      "name": "Marthandam Honey",
+      "goods": "Food Stuff",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2021-11-29"
+    },
+    {
+      "sl_no": 479,
+      "app_no": "1052",
+      "name": "Kavindhapadi Nattu Sakkarai",
+      "goods": "Food Stuff",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2023-02-02"
+    },
+    {
+      "sl_no": 480,
+      "app_no": "5",
+      "name": "Salem Fabric",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2004-02-12"
+    },
+    {
+      "sl_no": 481,
+      "app_no": "15",
+      "name": "Kancheepuram Silk",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2004-10-07"
+    },
+    {
+      "sl_no": 482,
+      "app_no": "16",
+      "name": "Bhavani Jamakkalam",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2004-10-25"
+    },
+    {
+      "sl_no": 483,
+      "app_no": "21",
+      "name": "Madurai Sungudi",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2005-01-24"
+    },
+    {
+      "sl_no": 484,
+      "app_no": "47",
+      "name": "Thanjavur Painting",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2006-01-04"
+    },
+    {
+      "sl_no": 485,
+      "app_no": "63",
+      "name": "Thanjavur Art Plate",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2006-07-26"
+    },
+    {
+      "sl_no": 486,
+      "app_no": "64",
+      "name": "Swamimalai Bronze Icons",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2006-07-26"
+    },
+    {
+      "sl_no": 487,
+      "app_no": "65",
+      "name": "Temple Jewellery of Nagercoil",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2006-07-26"
+    },
+    {
+      "sl_no": 488,
+      "app_no": "92",
+      "name": "Arani Silk",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2007-04-25"
+    },
+    {
+      "sl_no": 489,
+      "app_no": "93",
+      "name": "Kovai Kora Cotton Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2007-04-25"
+    },
+    {
+      "sl_no": 490,
+      "app_no": "94",
+      "name": "Salem Silk know as Salem Venpattu",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2007-05-16"
+    },
+    {
+      "sl_no": 491,
+      "app_no": "96",
+      "name": "Thanjavur Doll",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2007-05-18"
+    },
+    {
+      "sl_no": 492,
+      "app_no": "135",
+      "name": "Toda Embroidery",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2008-09-11"
+    },
+    {
+      "sl_no": 493,
+      "app_no": "195",
+      "name": "Pattamadai Pai (\"Pattamadai Mat\")",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2010-01-25"
+    },
+    {
+      "sl_no": 494,
+      "app_no": "196",
+      "name": "Nachiarkoil Kuthuvilakku (\"Nachiarkoil Lamp\")",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2010-02-08"
+    },
+    {
+      "sl_no": 495,
+      "app_no": "200",
+      "name": "Chettinad Kottan",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2010-03-17"
+    },
+    {
+      "sl_no": 496,
+      "app_no": "209",
+      "name": "Thanjavur Veenai",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2010-07-23"
+    },
+    {
+      "sl_no": 497,
+      "app_no": "422",
+      "name": "Kandangi Saree",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2013-05-16"
+    },
+    {
+      "sl_no": 498,
+      "app_no": "423",
+      "name": "Thanjavur Netti Works",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2013-05-22"
+    },
+    {
+      "sl_no": 499,
+      "app_no": "426",
+      "name": "Mahabalipuram Stone Sculpture",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2013-05-31"
+    },
+    {
+      "sl_no": 500,
+      "app_no": "429",
+      "name": "Arumbavur Wood Carvings",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2013-07-05"
+    },
+    {
+      "sl_no": 501,
+      "app_no": "480",
+      "name": "Thirubuvanam Silk Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2014-04-15"
+    },
+    {
+      "sl_no": 502,
+      "app_no": "513",
+      "name": "Thanjavur Art Plate (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 503,
+      "app_no": "514",
+      "name": "Swamimalai Bronze Icons (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 504,
+      "app_no": "515",
+      "name": "Temple Jewellery of Nagercoil (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2015-01-08"
+    },
+    {
+      "sl_no": 505,
+      "app_no": "424",
+      "name": "Karuppur Kalamkari Paintings",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2013-05-28"
+    },
+    {
+      "sl_no": 506,
+      "app_no": "431",
+      "name": "Kallakurichi Wood Carving",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2013-07-05"
+    },
+    {
+      "sl_no": 507,
+      "app_no": "467",
+      "name": "Narasinghapettai Nagaswaram",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2014-01-31"
+    },
+    {
+      "sl_no": 508,
+      "app_no": "400",
+      "name": "Dindigul Locks",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2013-01-29"
+    },
+    {
+      "sl_no": 509,
+      "app_no": "428",
+      "name": "Myladi Stone Carvings",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2013-06-28"
+    },
+    {
+      "sl_no": 510,
+      "app_no": "561",
+      "name": "Manamadurai Pottery",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2016-07-28"
+    },
+    {
+      "sl_no": 511,
+      "app_no": "574",
+      "name": "Thaikkal Rattan Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2017-01-31"
+    },
+    {
+      "sl_no": 512,
+      "app_no": "698",
+      "name": "Jaderi Namakatti",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2020-08-28"
+    },
+    {
+      "sl_no": 513,
+      "app_no": "766",
+      "name": "Negamam Cotton Saree",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2021-06-29"
+    },
+    {
+      "sl_no": 514,
+      "app_no": "762",
+      "name": "Chedibutta Saree",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2021-06-15"
+    },
+    {
+      "sl_no": 515,
+      "app_no": "754",
+      "name": "Vilachery Clay Toys",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2021-04-23"
+    },
+    {
+      "sl_no": 516,
+      "app_no": "816",
+      "name": "Thovalai Maanika Maalai",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2022-01-13"
+    },
+    {
+      "sl_no": 517,
+      "app_no": "770",
+      "name": "Ambasamudram Choppu Saman (Wooden Toys)",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2021-07-19"
+    },
+    {
+      "sl_no": 518,
+      "app_no": "857",
+      "name": "Woraiyur Cotton Saree",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2022-03-25"
+    },
+    {
+      "sl_no": 519,
+      "app_no": "880",
+      "name": "Namakkal Maakkal Paattirangal",
+      "goods": "Handicraft",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2022-04-22"
+    },
+    {
+      "sl_no": 520,
+      "app_no": "26",
+      "name": "Coimbatore Wet Grinder",
+      "goods": "Manufactured",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2005-03-14"
+    },
+    {
+      "sl_no": 521,
+      "app_no": "95",
+      "name": "East India Leather",
+      "goods": "Manufactured",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "filing_date": "2007-05-18"
+    },
+    {
+      "sl_no": 522,
+      "app_no": "706",
+      "name": "Tandur Redgram",
+      "goods": "Agricultural",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2020-09-24"
+    },
+    {
+      "sl_no": 523,
+      "app_no": "984",
+      "name": "Warangal Chapata Chilli",
+      "goods": "Agricultural",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2022-09-06"
+    },
+    {
+      "sl_no": 524,
+      "app_no": "193",
+      "name": "Hyderabad Haleem",
+      "goods": "Food Stuff",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2009-12-18"
+    },
+    {
+      "sl_no": 525,
+      "app_no": "4",
+      "name": "Pochampally Ikat",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2003-12-15"
+    },
+    {
+      "sl_no": 526,
+      "app_no": "53",
+      "name": "Silver Filigree of Karimnagar",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2006-04-28"
+    },
+    {
+      "sl_no": 527,
+      "app_no": "91",
+      "name": "Nirmal Toys and Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2007-04-16"
+    },
+    {
+      "sl_no": 528,
+      "app_no": "105",
+      "name": "Nirmal Furniture",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2007-08-01"
+    },
+    {
+      "sl_no": 529,
+      "app_no": "106",
+      "name": "Nirmal Paintings",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2007-08-01"
+    },
+    {
+      "sl_no": 530,
+      "app_no": "137",
+      "name": "Gadwal Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2008-09-22"
+    },
+    {
+      "sl_no": 531,
+      "app_no": "188",
+      "name": "Siddipet Gollabama",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2009-11-05"
+    },
+    {
+      "sl_no": 532,
+      "app_no": "190",
+      "name": "Cheriyal Paintings",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2009-11-20"
+    },
+    {
+      "sl_no": 533,
+      "app_no": "194",
+      "name": "Pembarthi Metal Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2009-12-22"
+    },
+    {
+      "sl_no": 534,
+      "app_no": "214",
+      "name": "Narayanpet Handloom Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2010-08-02"
+    },
+    {
+      "sl_no": 535,
+      "app_no": "521",
+      "name": "Adilabad Dokra",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2015-03-06"
+    },
+    {
+      "sl_no": 536,
+      "app_no": "523",
+      "name": "Warangal Durries",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2015-03-06"
+    },
+    {
+      "sl_no": 537,
+      "app_no": "562",
+      "name": "Pochampally Ikat (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2016-08-08"
+    },
+    {
+      "sl_no": 538,
+      "app_no": "599",
+      "name": "Telia Rumal",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2017-12-15"
+    },
+    {
+      "sl_no": 539,
+      "app_no": "917",
+      "name": "Hyderabad Lac Bangles",
+      "goods": "Handicraft",
+      "states": [
+        "Telangana"
+      ],
+      "filing_date": "2022-06-23"
+    },
+    {
+      "sl_no": 540,
+      "app_no": "436",
+      "name": "Tripura Queen Pineapple",
+      "goods": "Agricultural",
+      "states": [
+        "Tripura"
+      ],
+      "filing_date": "2013-08-29"
+    },
+    {
+      "sl_no": 541,
+      "app_no": "1072",
+      "name": "Tripura Matabari Peda (Sweet)",
+      "goods": "Food Stuff",
+      "states": [
+        "Tripura"
+      ],
+      "filing_date": "2023-03-31"
+    },
+    {
+      "sl_no": 542,
+      "app_no": "893",
+      "name": "Tripura Risa Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Tripura"
+      ],
+      "filing_date": "2022-05-18"
+    },
+    {
+      "sl_no": 543,
+      "app_no": "1071",
+      "name": "Tripura Pachra-Rignai Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Tripura"
+      ],
+      "filing_date": "2023-03-31"
+    },
+    {
+      "sl_no": 544,
+      "app_no": "50",
+      "name": "Allahabad Surkha Guava",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2006-02-13"
+    },
+    {
+      "sl_no": 545,
+      "app_no": "125",
+      "name": "Mango Malihabadi Dusseheri",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2008-05-15"
+    },
+    {
+      "sl_no": 546,
+      "app_no": "205",
+      "name": "Kalanamak Rice",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2010-03-25"
+    },
+    {
+      "sl_no": 547,
+      "app_no": "206",
+      "name": "Rataul Mango",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2010-04-05"
+    },
+    {
+      "sl_no": 548,
+      "app_no": "715",
+      "name": "Adamchini Chawal",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2020-11-04"
+    },
+    {
+      "sl_no": 549,
+      "app_no": "668",
+      "name": "Pratapgarh Aonla",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-10-09"
+    },
+    {
+      "sl_no": 550,
+      "app_no": "716",
+      "name": "Banaras Langda Aam (Mango)",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2020-11-04"
+    },
+    {
+      "sl_no": 551,
+      "app_no": "717",
+      "name": "Ramnagar Bhanta (Brinjal)",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2020-11-04"
+    },
+    {
+      "sl_no": 552,
+      "app_no": "730",
+      "name": "Banaras Pan (Betel Leaf)",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2020-12-30"
+    },
+    {
+      "sl_no": 553,
+      "app_no": "823",
+      "name": "Banaras Lal Bharwamirch",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-02-03"
+    },
+    {
+      "sl_no": 554,
+      "app_no": "833",
+      "name": "Chiraigaon Karonda of Varanasi",
+      "goods": "Agricultural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-02-15"
+    },
+    {
+      "sl_no": 555,
+      "app_no": "672",
+      "name": "Hathras Hing",
+      "goods": "Food Stuff",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-10-24"
+    },
+    {
+      "sl_no": 556,
+      "app_no": "723",
+      "name": "Muzaffarnagar Gur (Jaggery)",
+      "goods": "Food Stuff",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2020-12-02"
+    },
+    {
+      "sl_no": 557,
+      "app_no": "859",
+      "name": "Banaras Lal Peda",
+      "goods": "Food Stuff",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-03-28"
+    },
+    {
+      "sl_no": 558,
+      "app_no": "999",
+      "name": "Jaunpur Imarti",
+      "goods": "Food Stuff",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-10-26"
+    },
+    {
+      "sl_no": 559,
+      "app_no": "1000",
+      "name": "Banaras Thandai",
+      "goods": "Food Stuff",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-10-26"
+    },
+    {
+      "sl_no": 560,
+      "app_no": "941",
+      "name": "Banaras Tirangi Barfi",
+      "goods": "Food Stuff",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-08-12"
+    },
+    {
+      "sl_no": 561,
+      "app_no": "99",
+      "name": "Banaras Brocades And Sarees",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2007-07-04"
+    },
+    {
+      "sl_no": 562,
+      "app_no": "119",
+      "name": "Lucknow Chikan Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2007-12-07"
+    },
+    {
+      "sl_no": 563,
+      "app_no": "148",
+      "name": "Hand Made Carpet of Bhadohi",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2008-12-02"
+    },
+    {
+      "sl_no": 564,
+      "app_no": "155 & 156",
+      "name": "Firozabad Glass (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2009-02-09"
+    },
+    {
+      "sl_no": 565,
+      "app_no": "159 & 160",
+      "name": "Kanpur Saddlery (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2009-02-09"
+    },
+    {
+      "sl_no": 566,
+      "app_no": "161 & 162",
+      "name": "Moradabad Metal Craft (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2009-02-09"
+    },
+    {
+      "sl_no": 567,
+      "app_no": "177",
+      "name": "Varanasi Glass Beads",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2009-07-06"
+    },
+    {
+      "sl_no": 568,
+      "app_no": "178",
+      "name": "Khurja Pottery",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2009-07-06"
+    },
+    {
+      "sl_no": 569,
+      "app_no": "184",
+      "name": "Saharanpur Wood Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2009-08-17"
+    },
+    {
+      "sl_no": 570,
+      "app_no": "233",
+      "name": "Agra Durrie",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2011-04-01"
+    },
+    {
+      "sl_no": 571,
+      "app_no": "234",
+      "name": "Farrukhabad Prints",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2011-04-01"
+    },
+    {
+      "sl_no": 572,
+      "app_no": "236",
+      "name": "Lucknow Zardozi",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2011-04-01"
+    },
+    {
+      "sl_no": 573,
+      "app_no": "237",
+      "name": "Banaras Brocades And Sarees (Logo)",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2011-04-29"
+    },
+    {
+      "sl_no": 574,
+      "app_no": "397",
+      "name": "Banaras Gulabi Meenakari Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2013-01-24"
+    },
+    {
+      "sl_no": 575,
+      "app_no": "398",
+      "name": "Banaras Metal Repouse Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2013-01-24"
+    },
+    {
+      "sl_no": 576,
+      "app_no": "457",
+      "name": "Varanasi Wooden Lacquerware & Toys",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2013-10-31"
+    },
+    {
+      "sl_no": 577,
+      "app_no": "458",
+      "name": "Mirzapur Handmade Dari",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2013-10-31"
+    },
+    {
+      "sl_no": 578,
+      "app_no": "459",
+      "name": "Nizamabad Black Clay Pottery",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2013-10-31"
+    },
+    {
+      "sl_no": 579,
+      "app_no": "555",
+      "name": "Ghazipur Wall Hanging",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2016-07-25"
+    },
+    {
+      "sl_no": 580,
+      "app_no": "556",
+      "name": "Varanasi Soft Stone Jali Work",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2016-07-25"
+    },
+    {
+      "sl_no": 581,
+      "app_no": "619",
+      "name": "Gorakhpur Terracotta",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2018-09-10"
+    },
+    {
+      "sl_no": 582,
+      "app_no": "620",
+      "name": "Banaras Zardozi",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2018-09-10"
+    },
+    {
+      "sl_no": 583,
+      "app_no": "621",
+      "name": "Chunar Glaze Pottery",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2018-09-10"
+    },
+    {
+      "sl_no": 584,
+      "app_no": "622",
+      "name": "Mirzapur Pital Bartan",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2018-09-10"
+    },
+    {
+      "sl_no": 585,
+      "app_no": "623",
+      "name": "Banaras Wood Carving",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2018-09-10"
+    },
+    {
+      "sl_no": 586,
+      "app_no": "624",
+      "name": "Banaras Hand Block Print",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2018-09-10"
+    },
+    {
+      "sl_no": 587,
+      "app_no": "645",
+      "name": "Mau Saree",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-03-04"
+    },
+    {
+      "sl_no": 588,
+      "app_no": "664",
+      "name": "Aligarh Tala",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-10-09"
+    },
+    {
+      "sl_no": 589,
+      "app_no": "665",
+      "name": "Bakhira Brassware",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-10-09"
+    },
+    {
+      "sl_no": 590,
+      "app_no": "666",
+      "name": "Banda Shazar Patthar craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-10-09"
+    },
+    {
+      "sl_no": 591,
+      "app_no": "667",
+      "name": "Nagina Wood Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-10-09"
+    },
+    {
+      "sl_no": 592,
+      "app_no": "671",
+      "name": "Mahoba Gaura Patthar Hastashlip",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-10-24"
+    },
+    {
+      "sl_no": 593,
+      "app_no": "673",
+      "name": "Mainpuri Tarkashi",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-10-24"
+    },
+    {
+      "sl_no": 594,
+      "app_no": "674",
+      "name": "Sambhal Horn Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-10-24"
+    },
+    {
+      "sl_no": 595,
+      "app_no": "670",
+      "name": "Amroha Dholak",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-10-24"
+    },
+    {
+      "sl_no": 596,
+      "app_no": "731",
+      "name": "Baghpat Home Furnishings",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2020-12-30"
+    },
+    {
+      "sl_no": 597,
+      "app_no": "732",
+      "name": "Barabanki Handloom Product",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2020-12-30"
+    },
+    {
+      "sl_no": 598,
+      "app_no": "733",
+      "name": "Kalpi Handmade Paper",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2020-12-30"
+    },
+    {
+      "sl_no": 599,
+      "app_no": "722",
+      "name": "Jalesar Dhatu Shilp (Metal Craft)",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2020-12-02"
+    },
+    {
+      "sl_no": 600,
+      "app_no": "677",
+      "name": "Patchwork of Rampur",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-11-28"
+    },
+    {
+      "sl_no": 601,
+      "app_no": "818",
+      "name": "Mathura Sanjhi Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-01-19"
+    },
+    {
+      "sl_no": 602,
+      "app_no": "822",
+      "name": "Banaras Tabla",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-02-01"
+    },
+    {
+      "sl_no": 603,
+      "app_no": "824",
+      "name": "Pilibhit Bansuri",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-02-03"
+    },
+    {
+      "sl_no": 604,
+      "app_no": "924",
+      "name": "Banaras Shehnai",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-07-11"
+    },
+    {
+      "sl_no": 605,
+      "app_no": "930",
+      "name": "Sambhal Bone Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-07-22"
+    },
+    {
+      "sl_no": 606,
+      "app_no": "933",
+      "name": "Moonj Craft of Uttar Pradesh",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-07-28"
+    },
+    {
+      "sl_no": 607,
+      "app_no": "936",
+      "name": "Chitrakoot Wooden Craft & Toys",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-08-02"
+    },
+    {
+      "sl_no": 608,
+      "app_no": "1033",
+      "name": "Banaras Mural Painting",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-12-16"
+    },
+    {
+      "sl_no": 609,
+      "app_no": "820",
+      "name": "Pilkhuwa Hand Block Print Textile",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-01-25"
+    },
+    {
+      "sl_no": 610,
+      "app_no": "923",
+      "name": "Banaras Metal Casting Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-07-11"
+    },
+    {
+      "sl_no": 611,
+      "app_no": "926",
+      "name": "Bareilly Cane & Bamboo Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-07-18"
+    },
+    {
+      "sl_no": 612,
+      "app_no": "928",
+      "name": "Tharu Embroidery of Uttar Pradesh",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-07-19"
+    },
+    {
+      "sl_no": 613,
+      "app_no": "929",
+      "name": "Bareilly Zari Zardoji",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2022-07-19"
+    },
+    {
+      "sl_no": 614,
+      "app_no": "1147",
+      "name": "Mathura Zari Poshak",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2023-10-04"
+    },
+    {
+      "sl_no": 615,
+      "app_no": "157 & 158",
+      "name": "Kannauj Perfume (Logo)",
+      "goods": "Manufactured",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2009-02-09"
+    },
+    {
+      "sl_no": 616,
+      "app_no": "389",
+      "name": "Meerut Scissors",
+      "goods": "Manufactured",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2012-12-12"
+    },
+    {
+      "sl_no": 617,
+      "app_no": "721",
+      "name": "Agra Leather Footwear",
+      "goods": "Manufactured",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2020-12-02"
+    },
+    {
+      "sl_no": 618,
+      "app_no": "1219",
+      "name": "Meerut Bugle",
+      "goods": "Manufactured",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2024-04-09"
+    },
+    {
+      "sl_no": 619,
+      "app_no": "557",
+      "name": "Chunar Balua Patthar",
+      "goods": "Natural Goods",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2016-07-25"
+    },
+    {
+      "sl_no": 620,
+      "app_no": "661",
+      "name": "Agra Stone Inlay Work",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-09-30"
+    },
+    {
+      "sl_no": 621,
+      "app_no": "678",
+      "name": "Bareilly Terracotta",
+      "goods": "Handicraft",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "filing_date": "2019-11-28"
+    },
+    {
+      "sl_no": 622,
+      "app_no": "520",
+      "name": "Uttarakhand Tejpat",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2015-01-27"
+    },
+    {
+      "sl_no": 623,
+      "app_no": "650",
+      "name": "Kumaon Chyura Oil",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2019-05-27"
+    },
+    {
+      "sl_no": 624,
+      "app_no": "651",
+      "name": "Munsyari Rajma",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2019-05-27"
+    },
+    {
+      "sl_no": 625,
+      "app_no": "829",
+      "name": "Uttarakhand Berinag Tea",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-02-11"
+    },
+    {
+      "sl_no": 626,
+      "app_no": "835",
+      "name": "Uttarakhand Mandua",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-02-18"
+    },
+    {
+      "sl_no": 627,
+      "app_no": "841",
+      "name": "Uttarakhand Jhangora",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-03-01"
+    },
+    {
+      "sl_no": 628,
+      "app_no": "844",
+      "name": "Uttarakhand Gahat",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-03-03"
+    },
+    {
+      "sl_no": 629,
+      "app_no": "852",
+      "name": "Uttarakhand Lal Chawal (Red Rice)",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-03-14"
+    },
+    {
+      "sl_no": 630,
+      "app_no": "856",
+      "name": "Uttarakhand Kala Bhat",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-03-18"
+    },
+    {
+      "sl_no": 631,
+      "app_no": "860",
+      "name": "Uttarakhand Malta Fruit",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-03-29"
+    },
+    {
+      "sl_no": 632,
+      "app_no": "863",
+      "name": "Uttarakhand Chaulai (Ramdana)",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-04-11"
+    },
+    {
+      "sl_no": 633,
+      "app_no": "864",
+      "name": "Almora Lakhori Mirchi",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-04-11"
+    },
+    {
+      "sl_no": 634,
+      "app_no": "867",
+      "name": "Uttarakhand Pahari Toor Dal",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-04-12"
+    },
+    {
+      "sl_no": 635,
+      "app_no": "905",
+      "name": "Ramnagar Nainital Litchi",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-06-03"
+    },
+    {
+      "sl_no": 636,
+      "app_no": "907",
+      "name": "Ramgarh Nainital Aadu (Peach)",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-06-14"
+    },
+    {
+      "sl_no": 637,
+      "app_no": "1188",
+      "name": "Uttarakhand Bedu (Fruit)",
+      "goods": "Agricultural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2027-02-27"
+    },
+    {
+      "sl_no": 638,
+      "app_no": "866",
+      "name": "Uttarakhand Buransh",
+      "goods": "Food Stuff",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-04-12"
+    },
+    {
+      "sl_no": 639,
+      "app_no": "1390",
+      "name": "Uttarakhand Badri Cow Ghee",
+      "goods": "Food Stuff",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2024-12-12"
+    },
+    {
+      "sl_no": 640,
+      "app_no": "589",
+      "name": "Bhotia Dann of Uttarakhand",
+      "goods": "Handicraft",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2017-09-18"
+    },
+    {
+      "sl_no": 641,
+      "app_no": "648",
+      "name": "Uttarakhand Aipan",
+      "goods": "Handicraft",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2019-05-27"
+    },
+    {
+      "sl_no": 642,
+      "app_no": "652",
+      "name": "Uttarakhand Ringal Craft",
+      "goods": "Handicraft",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2019-05-27"
+    },
+    {
+      "sl_no": 643,
+      "app_no": "653",
+      "name": "Uttarakhand Tamta Product",
+      "goods": "Handicraft",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2019-05-27"
+    },
+    {
+      "sl_no": 644,
+      "app_no": "654",
+      "name": "Uttarakhand Thulma",
+      "goods": "Handicraft",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2019-05-27"
+    },
+    {
+      "sl_no": 645,
+      "app_no": "832",
+      "name": "Uttarakhand Bichhu Buti (Nettle) Fabrics",
+      "goods": "Handicraft",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-02-15"
+    },
+    {
+      "sl_no": 646,
+      "app_no": "874",
+      "name": "Rangwali Pichhoda of Kumaon",
+      "goods": "Handicraft",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-04-19"
+    },
+    {
+      "sl_no": 647,
+      "app_no": "918",
+      "name": "Chamoli Wooden Ramman Mask",
+      "goods": "Handicraft",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-07-01"
+    },
+    {
+      "sl_no": 648,
+      "app_no": "919",
+      "name": "Uttarakhand Likhai (Wood Carving)",
+      "goods": "Handicraft",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-07-01"
+    },
+    {
+      "sl_no": 649,
+      "app_no": "873",
+      "name": "Nainital Mombatti (Candle)",
+      "goods": "Manufactured",
+      "states": [
+        "Uttarakhand"
+      ],
+      "filing_date": "2022-04-19"
+    },
+    {
+      "sl_no": 650,
+      "app_no": "1 & 2",
+      "name": "Darjeeling Tea (word & Logo)",
+      "goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2003-10-27"
+    },
+    {
+      "sl_no": 651,
+      "app_no": "111",
+      "name": "Malda Laxman Bhog Mango",
+      "goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2007-09-19"
+    },
+    {
+      "sl_no": 652,
+      "app_no": "112",
+      "name": "Malda Khirsapati (Himsagar) Mango",
+      "goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2007-09-19"
+    },
+    {
+      "sl_no": 653,
+      "app_no": "113",
+      "name": "Malda Fazli Mango",
+      "goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2007-10-01"
+    },
+    {
+      "sl_no": 654,
+      "app_no": "530",
+      "name": "Tulaipanji Rice",
+      "goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2015-08-24"
+    },
+    {
+      "sl_no": 655,
+      "app_no": "531",
+      "name": "Gobindabhog Rice",
+      "goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2015-08-24"
+    },
+    {
+      "sl_no": 656,
+      "app_no": "743",
+      "name": "Kalonunia Rice",
+      "goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2021-03-12"
+    },
+    {
+      "sl_no": 657,
+      "app_no": "1062",
+      "name": "Baruipur Guava",
+      "goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2023-02-24"
+    },
+    {
+      "sl_no": 658,
+      "app_no": "1042",
+      "name": "Radhunipagal Rice",
+      "goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2023-01-10"
+    },
+    {
+      "sl_no": 659,
+      "app_no": "943",
+      "name": "Darjeeling Mandarin",
+      "goods": "Agricultural",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2022-08-22"
+    },
+    {
+      "sl_no": 660,
+      "app_no": "525",
+      "name": "Bardhaman Sitabhog",
+      "goods": "Food Stuff",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2015-03-13"
+    },
+    {
+      "sl_no": 661,
+      "app_no": "526",
+      "name": "Bardhaman Mihidana",
+      "goods": "Food Stuff",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2015-03-13"
+    },
+    {
+      "sl_no": 662,
+      "app_no": "533",
+      "name": "Banglar Rasogolla",
+      "goods": "Food Stuff",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2015-09-18"
+    },
+    {
+      "sl_no": 663,
+      "app_no": "769",
+      "name": "Sundarban Honey",
+      "goods": "Food Stuff",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2021-07-12"
+    },
+    {
+      "sl_no": 664,
+      "app_no": "1020",
+      "name": "Kamarpukur Sada Bode",
+      "goods": "Food Stuff",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2022-12-06"
+    },
+    {
+      "sl_no": 665,
+      "app_no": "1022",
+      "name": "Banglar Nolen Gur Sandesh",
+      "goods": "Food Stuff",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2022-12-06"
+    },
+    {
+      "sl_no": 666,
+      "app_no": "1035",
+      "name": "Murshidabad Chhanabora",
+      "goods": "Food Stuff",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2022-12-21"
+    },
+    {
+      "sl_no": 667,
+      "app_no": "1036",
+      "name": "Bishnupur Motichur Laddu",
+      "goods": "Food Stuff",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2022-12-21"
+    },
+    {
+      "sl_no": 668,
+      "app_no": "382",
+      "name": "Joynagar Moa",
+      "goods": "Food Stuff",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2012-05-10"
+    },
+    {
+      "sl_no": 669,
+      "app_no": "52",
+      "name": "Nakshi Kantha",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2006-04-07"
+    },
+    {
+      "sl_no": 670,
+      "app_no": "104",
+      "name": "Santiniketan Leather Goods",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2007-07-12"
+    },
+    {
+      "sl_no": 671,
+      "app_no": "138",
+      "name": "Santipore Saree",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2008-09-22"
+    },
+    {
+      "sl_no": 672,
+      "app_no": "173",
+      "name": "Baluchari Saree",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2009-06-01"
+    },
+    {
+      "sl_no": 673,
+      "app_no": "176",
+      "name": "Dhaniakhali Saree",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2009-07-02"
+    },
+    {
+      "sl_no": 674,
+      "app_no": "453",
+      "name": "Bankura Panchmura Terracotta Craft",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2013-09-23"
+    },
+    {
+      "sl_no": 675,
+      "app_no": "563",
+      "name": "Bengal Dokra",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2016-08-17"
+    },
+    {
+      "sl_no": 676,
+      "app_no": "564",
+      "name": "Bengal Patachitra",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2016-08-17"
+    },
+    {
+      "sl_no": 677,
+      "app_no": "565",
+      "name": "Purulia Chau Mask",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2016-08-17"
+    },
+    {
+      "sl_no": 678,
+      "app_no": "566",
+      "name": "Wooden Mask of Kushmandi",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2016-08-17"
+    },
+    {
+      "sl_no": 679,
+      "app_no": "567",
+      "name": "Madurkathi",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2016-08-18"
+    },
+    {
+      "sl_no": 680,
+      "app_no": "702",
+      "name": "Tangail Saree of Bengal",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2020-09-08"
+    },
+    {
+      "sl_no": 681,
+      "app_no": "703",
+      "name": "Garad Saree",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2020-09-08"
+    },
+    {
+      "sl_no": 682,
+      "app_no": "704",
+      "name": "Korial saree",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2020-09-08"
+    },
+    {
+      "sl_no": 683,
+      "app_no": "676",
+      "name": "Banglar Muslin",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2019-11-18"
+    },
+    {
+      "sl_no": 684,
+      "app_no": "921",
+      "name": "Malda Nistari Silk Yarn",
+      "goods": "Handicraft",
+      "states": [
+        "West Bengal"
+      ],
+      "filing_date": "2022-07-11"
+    }
+  ]
+}

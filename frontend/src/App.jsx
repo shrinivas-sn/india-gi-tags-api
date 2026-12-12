@@ -6,6 +6,7 @@ import Navbar from './components/Navbar';
 import { apiGet } from './lib/api';
 import { usePageMeta } from './lib/seo';
 import DocsPage from './pages/DocsPage';
+import GiTagListPage from './pages/GiTagListPage';
 import GuidesPage from './pages/GuidesPage';
 import HomePage from './pages/HomePage';
 import NotFoundPage from './pages/NotFoundPage';
@@ -49,6 +50,7 @@ export function AppContent() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/docs" element={<DocsPage />} />
+            <Route path="/gi-tag-list" element={<GiTagListPage />} />
             <Route path="/playground" element={<PlaygroundPage />} />
             <Route path="/guides" element={<GuidesPage />} />
             <Route path="/guides/:id" element={<GuidesPage />} />

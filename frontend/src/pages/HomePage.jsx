@@ -55,7 +55,10 @@ export default function HomePage() {
           India’s register.
         </p>
         <div className="hero-actions">
-          <Link className="btn btn-primary" to="/playground">
+          <Link className="btn btn-primary" to="/gi-tag-list">
+            GI tag list of India, state wise
+          </Link>
+          <Link className="btn btn-secondary" to="/playground">
             Open API Playground
           </Link>
           <Link className="btn btn-secondary" to="/docs">
