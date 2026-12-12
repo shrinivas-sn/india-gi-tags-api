@@ -71,7 +71,7 @@ const plain = (html) =>
 
 test('SSR renders every primary route cleanly with exactly one h1 and real snapshot counts', () => {
   const checks = [
-    { route: '/', expected: 'India Geographical Indications Registry API' },
+    { route: '/', expected: 'India GI Tags List API (IP India register)' },
     { route: '/docs', expected: 'API Documentation' },
     { route: '/playground', expected: 'Interactive API Playground' },
     { route: '/guides', expected: String(snap.meta.count) },

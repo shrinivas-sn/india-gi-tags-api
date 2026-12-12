@@ -48,7 +48,7 @@ export default function HomePage() {
   return (
     <div className="container">
       <section className="hero-ledger">
-        <h1>India Geographical Indications Registry API</h1>
+        <h1>India GI Tags List API (IP India register)</h1>
         <p className="hero-lead">
           Free, keyless REST API serving {snapshot.meta.count.toLocaleString('en-IN')} officially registered Indian
           Geographical Indications across {snapshot.meta.state_count} States and Union Territories, parsed from IP

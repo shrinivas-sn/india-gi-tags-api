@@ -1,8 +1,8 @@
 export const PAGE_META = {
   '/': {
-    title: 'India GI Tags API: official IP India registry',
+    title: 'GI Tags India List API — Registered GIs, Free',
     description:
-      'Free, keyless REST API for 684 officially registered Indian Geographical Indications across 34 States and UTs, sourced from IP India.',
+      'Free, keyless API for the full list of GI tags in India: every registered Geographical Indication by state and goods type, from IP India.',
   },
   '/docs': {
     title: 'API reference | India GI Tags API',
